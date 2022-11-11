@@ -43,16 +43,24 @@ You can cross reference the IPC-HERMES-9852 features prefixed with a number with
 
 \* See Comment
 
+### 2.4 Remote Configuration
+
+| Feature                            | Supported   | Comment                   |
+| --------------------------------   | ----------- | ------------------------- |
+| 3.19 SetConfiguration              | No*         | Use of the MultiPlug (web) Browser allows you to remotely setup the connections|
+| 3.20 GetConfiguration              | Yes*        | [Use a separate MultiPlug Extension](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/5#issuecomment-1240682324) `MultiPlug.Ext.Hermes.Config`
+| 3.22 SupervisoryServiceDescription | Yes*        | [Use a separate MultiPlug Extension](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/5#issuecomment-1240682324) `MultiPlug.Ext.Hermes.Config`. See 3.19, 3.20, 3.3|
+
 ### 2.5 Communication With Supervisory System (Vertical Channel)
 
 | Feature                            | Supported   | Comment                   |
 | --------------------------------   | ----------- | ------------------------- |
-| 3.19 SetConfiguration              | No          |
-| 3.20 GetConfiguration              | No*         |
-| 3.21 CurrentConfiguration          | Yes*        |
-| 3.22 SupervisoryServiceDescription | Yes         |
-| 3.23 BoardArrived                  | Yes         | 
-| 3.24 BoardDeparted                 | Yes         |
+| 3.19 SetConfiguration              | No          | Use 2.4 Remote Configuration functionality|
+| 3.20 GetConfiguration              | No          | Use 2.4 Remote Configuration functionality|
+| 3.21 CurrentConfiguration          | Yes*        |                           |
+| 3.22 SupervisoryServiceDescription | Yes         | See 3.3, 3.23, 3.24, 3.25, 3.26 and 3.27|
+| 3.23 BoardArrived                  | Yes         |                            |
+| 3.24 BoardDeparted                 | Yes         |                            |
 | 3.25 QueryWorkOrderInfo            | No*         | Planned                    |
 | 3.26 SendWorkOrderInfo             | No*         | Planned                    |
 | 3.27 ReplyWorkOrderInfo            | No*         | Planned                    |
