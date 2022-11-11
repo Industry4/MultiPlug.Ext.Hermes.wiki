@@ -6,6 +6,9 @@ Hardware connections for SMEMA are provided by other extensions, for example [Mu
 
 The abstracted architecture means that new extensions can be created to interface directly with [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) or by the use of the in-built REST API. This reduces the time and cost of developing a IPC-Hermes-9852 interface for SMT OEM machine builders.
 
+## Can I use the .dll in my own bespoke software?
+No. The .dll is an Extension of MultiPlug Edge Computing Platform and not a software development library.
+
 ## What is the MultiPlug Edge Computing Platform?
 Multiplug is a extendible .net platform to allow the creation of (web) Browser User Interfaces but intended to be run on the Edge (aka Intranet) and directly on the target device. Natively it provides REST APIs for data connections and web sockets for live user interface updates. The interaction between MultiPlug Extension occurs via Publish / Subscribe architecture of data events. On **Microsoft Windows** it runs as a **service** using .NET Framework, on **Linux** it runs as a **daemon** using the [Mono .NET framework](https://www.mono-project.com/).
 
