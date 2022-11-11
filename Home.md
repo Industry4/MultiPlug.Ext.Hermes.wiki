@@ -19,14 +19,16 @@ It currently runs with a 60 minute evaluation and a Licence [can be purchased](h
 
 You can cross reference the IPC-HERMES-9852 features prefixed with a number with [the specification document.](https://www.the-hermes-standard.info/wp-content/uploads/The_Hermes_Standard_Version_1_5.pdf)
 
+### Machine-to-Machine Communication (Horizontal Channel)
+
 | Feature                  | Supported | Comment                   |
 | -----------------------  | --------- | ------------------------- |
 | 3.3 CheckAlive           | Yes       | And Check Alive Response  |
-| 3.4 ServiceDescription  | Yes       | See 3.3,
-| 3.5 Notification
-| 3.6 BoardAvailable
-| 3.7 RevokeBoardAvailable
-| 3.8 MachineReady
+| 3.4 ServiceDescription   | Yes       | See 3.3, 3.16, 3.17, 3.18 and 3.18 |
+| 3.5 Notification         | Yes       | Sent on Error, Shutdown, Reconnection. All Notifications received are saved to the Log |
+| 3.6 BoardAvailable       | Yes       | And SubBoards added in 1.4 (20/09/21) |
+| 3.7 RevokeBoardAvailable | Yes       |                            |
+| 3.8 MachineReady         | Yes       | Synchronised with SMEMA state. Will contain a Forecast ID after a RevokeMachineReady if  |
 | 3.9 RevokeMachineReady
 | 3.10 StartTransport
 | 3.11 StopTransport
