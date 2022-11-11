@@ -23,6 +23,8 @@ Multiplug is a extendible .net platform to allow the creation of (web) Browser U
 ## What does it cost?
 It currently runs with a 60 minute evaluation and a Licence [can be purchased](https://www.smartfactorydirect.com/multiplugexthermes-software-license). The maintainer of the software, 4IR.UK British Systems, is ready to have any conversations regarding volume deployments so contact them directly.
 
+The cost of the licence maybe bundled with associated hardware. For example the [SMEMA Hermes Adaptor](https://www.the-hermes-standard-smema-adaptor.info/).
+
 ## What is supported?
 
 You can cross reference the IPC-HERMES-9852 features prefixed with a number with [the specification document.](https://www.the-hermes-standard.info/wp-content/uploads/The_Hermes_Standard_Version_1_5.pdf)
