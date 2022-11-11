@@ -38,7 +38,7 @@ You can cross reference the IPC-HERMES-9852 features prefixed with a number with
 | 3.12 TransportFinished   | Yes       | Synchronised with SMEMA state|
 | 3.16 BoardForecast       | Yes       | [User will be prompted to adjust the equipment manually or a Event will be triggered to conduct a automatic change if attached to a serial port.](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/28#issuecomment-1289859138)
 | 3.17 QueryBoardInfo      | Yes       |                            |
-| 3.18 SendBoardInfo       | Yes       |                            |
+| 3.18 SendBoardInfo       | Yes       | [The number of saved boards is settable and the default is 50](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/34#issuecomment-1254619924)                           |
 | 3.28 Command             | No*       | [Planned.](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/22) Currently passes messages Downstream and Upstream but does not act upon them|
 
 \* See Comment
