@@ -23,13 +23,13 @@ You can cross reference the IPC-HERMES-9852 features prefixed with a number with
 
 | Feature                  | Supported | Comment                   |
 | -----------------------  | --------- | ------------------------- |
-| 3.3 CheckAlive           | Yes       | And Check Alive Response  |
+| 3.3 CheckAlive           | Yes       | And `CheckAliveResponse` [can be Enabled](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/21#issuecomment-1203975622)  |
 | 3.4 ServiceDescription   | Yes       | See 3.3, 3.16, 3.17, 3.18 and 3.18 |
 | 3.5 Notification         | Yes       | Sent on Error, Shutdown, Reconnection. All Notifications received are saved to the Log |
 | 3.6 BoardAvailable       | Yes       | And SubBoards added in 1.4 (20/09/21). User [will be prompted to adjust the equipment manually or a Event will be triggered to conduct a automatic change if attached to a serial port.](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/28#issuecomment-1289859138) |
 | 3.7 RevokeBoardAvailable | Yes       |                            |
-| 3.8 MachineReady         | Yes       | Synchronised with SMEMA state. Will contain a Forecast ID after a RevokeMachineReady if Board Forecast has been sent.|
-| 3.9 RevokeMachineReady
+| 3.8 MachineReady         | Yes       | Synchronised with SMEMA state. Will contain a Forecast ID after a `RevokeMachineReady` if `BoardForecast` has been received|
+| 3.9 RevokeMachineReady   | Yes       | Synchronised with SMEMA state. Also used when a New `BoardForecast` has been received 
 | 3.10 StartTransport
 | 3.11 StopTransport
 | 3.12 TransportFinished
