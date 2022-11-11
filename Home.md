@@ -76,6 +76,7 @@ You can cross reference the IPC-HERMES-9852 features prefixed with a number with
 | (web) Browser User Interface       | Yes         | Over http port 80, https 443 Planned. [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/47#issuecomment-1277614453)|
 | Scan Station                       | Yes         | [#33](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/33) [#44](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/44)|
 | Hermes Data via External Source    | Yes         | [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/29)|
+| Auto generate Hermes Data          | Yes         | [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/4)|
 | Inspection Station                 | No*         | [Planned](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/10)|
 | IPC CFX Integration                | No*         | Planned                   |
 | REST API for SMEMA control         | No*         | [Planned for OEM Manufacturing Integration](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)|
