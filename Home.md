@@ -9,3 +9,40 @@ The abstracted architecture means that new extensions can be created to interfac
 ## What is the MultiPlug Edge Computing Platform?
 Multiplug is a extendible .net platform to allow the creation of (web) Browser User Interfaces but intended to be run on the Edge (aka Intranet) and directly on the target device. Natively it provides REST APIs for data connections and web sockets for live user interface updates. The interaction between MultiPlug Extension occurs via Publish / Subscribe architecture of data events. On **Microsoft Windows** it runs as a **service** using .NET Framework, on **Linux** it runs as a **daemon** using the [Mono .NET framework](https://www.mono-project.com/).
 
+## Who Maintains this Extension?
+[4IR.UK British Systems](https://www.4ir.uk/) has created this extension for their own use but predicts it will be beneficial for the SMTA community. 
+
+## What does it cost?
+It currently runs with a 60 minute evaluation and a Licence [can be purchased](https://www.smartfactorydirect.com/multiplugexthermes-software-license). The maintainer of the software, 4IR.UK British Systems, is ready to have any conversations regarding volume deployments so contact them directly.
+
+## What is supported?
+
+You can cross reference the IPC-HERMES-9852 features prefixed with a number with [the specification document.](https://www.the-hermes-standard.info/wp-content/uploads/The_Hermes_Standard_Version_1_5.pdf)
+
+| Feature                  | Supported | Comment                   |
+| -----------------------  | --------- | ------------------------- |
+| 3.3 CheckAlive           | Yes       | And Check Alive Response  |
+| 3.4 ServiceDescription  | Yes       | See 3.3,
+| 3.5 Notification
+| 3.6 BoardAvailable
+| 3.7 RevokeBoardAvailable
+| 3.8 MachineReady
+| 3.9 RevokeMachineReady
+| 3.10 StartTransport
+| 3.11 StopTransport
+| 3.12 TransportFinished
+| 3.16 BoardForecast
+| 3.17 QueryBoardInfo
+| 3.18 SendBoardInfo
+| 3.19 SetConfiguration
+| 3.20 GetConfiguration
+| 3.21 CurrentConfiguration
+| 3.22 SupervisoryServiceDescription
+| 3.23 BoardArrived
+| 3.24 BoardDeparted
+| 3.25 QueryWorkOrderInfo
+| 3.26 SendWorkOrderInfo
+| 3.27 ReplyWorkOrderInfo
+| 3.28 Command
+
+
