@@ -22,7 +22,7 @@ It currently runs with a 60 minute evaluation and a Licence [can be purchased](h
 
 You can cross reference the IPC-HERMES-9852 features prefixed with a number with [the specification document.](https://www.the-hermes-standard.info/wp-content/uploads/The_Hermes_Standard_Version_1_5.pdf)
 
-### Machine-to-Machine Communication (Horizontal Channel)
+### 2.3 Machine-to-Machine Communication (Horizontal Channel)
 
 | Feature                  | Supported | Comment                   |
 | -----------------------  | --------- | ------------------------- |
@@ -39,15 +39,20 @@ You can cross reference the IPC-HERMES-9852 features prefixed with a number with
 | 3.16 BoardForecast       | Yes       | [User will be prompted to adjust the equipment manually or a Event will be triggered to conduct a automatic change if attached to a serial port.](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/28#issuecomment-1289859138)
 | 3.17 QueryBoardInfo      | Yes       |                            |
 | 3.18 SendBoardInfo       | Yes       |                            |
-| 3.19 SetConfiguration
-| 3.20 GetConfiguration
-| 3.21 CurrentConfiguration
-| 3.22 SupervisoryServiceDescription
-| 3.23 BoardArrived
-| 3.24 BoardDeparted
-| 3.25 QueryWorkOrderInfo
-| 3.26 SendWorkOrderInfo
-| 3.27 ReplyWorkOrderInfo
-| 3.28 Command
+| 3.28 Command             | No (Planned)|                          |
+
+### 2.5 Communication With Supervisory System (Vertical Channel)
+
+| Feature                            | Supported   | Comment                   |
+| --------------------------------   | ----------- | ------------------------- |
+| 3.19 SetConfiguration              | No          |
+| 3.20 GetConfiguration              | No*         |
+| 3.21 CurrentConfiguration          | Yes*        |
+| 3.22 SupervisoryServiceDescription | Yes         |
+| 3.23 BoardArrived                  | Yes         | 
+| 3.24 BoardDeparted                 | Yes         |
+| 3.25 QueryWorkOrderInfo            | No (Planned)|
+| 3.26 SendWorkOrderInfo             | No (Planned)|
+| 3.27 ReplyWorkOrderInfo            | No (Planned)|
 
 
