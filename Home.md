@@ -69,9 +69,9 @@ You can cross reference the IPC-HERMES-9852 features prefixed with a number with
 | 3.22 SupervisoryServiceDescription | Yes         | See 3.3, 3.23, 3.24, 3.25, 3.26 and 3.27|
 | 3.23 BoardArrived                  | Yes         | [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/5#issuecomment-1241165370)|
 | 3.24 BoardDeparted                 | Yes         | [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/5#issuecomment-1241165370)|
-| 3.25 QueryWorkOrderInfo            | No*         | Planned                    |
+| 3.25 QueryWorkOrderInfo            | No*         | [Planned](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/55)                    |
 | 3.26 SendWorkOrderInfo             | No         | N/A. No use for the Extension to Send this message|
-| 3.27 ReplyWorkOrderInfo            | No*         | Planned                    |
+| 3.27 ReplyWorkOrderInfo            | No*         | [Planned](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/55)                    |
 
 \* See Comment
 
