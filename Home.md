@@ -64,6 +64,7 @@ You can cross reference the IPC-HERMES-9852 features prefixed with a number with
 | Feature                            | Supported   | Comment                   |
 | --------------------------------   | ----------- | ------------------------- |
 | General Setup                      | Yes         | [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/5) and [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/55)|
+| User Interface                     | Yes         | [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/60#issuecomment-1509982289)|
 | 3.19 SetConfiguration              | No          | Use of the MultiPlug (web) Browser allows you to remotely setup the connections|
 | 3.20 GetConfiguration              | No          | N/A. No use for the Extension to Send this message|
 | 3.21 CurrentConfiguration          | Yes*        | Use 2.4 Remote Configuration functionality|
