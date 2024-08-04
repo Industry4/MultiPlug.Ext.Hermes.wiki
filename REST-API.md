@@ -8,6 +8,7 @@
 * [Add Board to This Station](#add-board-to-this-station)
 * [Delete a Board](#delete-a-board)
 * [Board Query](#board-query)
+* [Restart Hermes Connections](#restart-hermes-connections)
 
 ## Lanes
 ### Description
@@ -139,7 +140,16 @@ Returns a Board record
   "subBoards": []
 }
 ```
-
 ### HTTP Response Codes
 * `200` `OK` - Will return a blank record if not found
 * `404` `Lane Not Found`
+
+## Restart Hermes Connections
+### Description
+Restart Hermes Connections of both Upstream and Downstream
+### URL
+`POST` `lane/restart/*` Replace * for the [Guid](#lanes) of the lane
+
+### HTTP Response Codes
+* `200` `OK`
+* `404` `Lane Not Found
