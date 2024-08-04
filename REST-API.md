@@ -5,6 +5,7 @@
 ## Index
 * [Lanes](#lanes)
 * [Add Board to Scan Station](#add-board-to-scan-station)
+* [Add Board to This Station](#add-board-to-this-station)
 
 ## Lanes
 ### Description
@@ -29,6 +30,37 @@ Returns the Lanes
 Adds a Board to Scan Station Queue
 ### URL
 `POST` `/api/multiplug.ext.hermes/scan/boards/new/`
+### Data
+* `String` `guid` [The guid of the lane](#lanes)
+* `String` `boardid`
+* `String` `boardidcreatedby`
+* `Bool` `failedboard`
+* `String` `producttypeid`
+* `Bool` `flippedboard`
+* `String` `topbarcode`
+* `String` `bottombarcode`
+* `String` `length`
+* `String` `width`
+* `String` `thickness`
+* `String` `conveyorspeed`
+* `String` `topclearanceheight`
+* `String` `bottomclearanceheight`
+* `String` `weight`
+* `String` `workorderid`
+* `String` `batchid`
+* `Int` `route`
+* `Int` `action`
+
+### HTTP Response Codes
+* `200` `OK`
+* `404` `Lane Not Found`
+* `422` `Unprocessed`
+
+## Add Board to This Station
+### Description
+Adds a Board to This Station Queue
+### URL
+`POST` `/api/multiplug.ext.hermes/this/boards/new/`
 ### Data
 * `String` `guid` [The guid of the lane](#lanes)
 * `String` `boardid`
