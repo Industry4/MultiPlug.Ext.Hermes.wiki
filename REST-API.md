@@ -9,6 +9,8 @@
 * [Delete a Board](#delete-a-board)
 * [Board Query](#board-query)
 * [Restart Hermes Connections](#restart-hermes-connections)
+* [Power Restart the Hermes hardware device](#power-restart)
+* [Power Shutdown the Hermes hardware device](#power-shutdown)
 
 ## Lanes
 ### Description
@@ -152,4 +154,22 @@ Restart Hermes Connections of both Upstream and Downstream
 
 ### HTTP Response Codes
 * `200` `OK`
-* `404` `Lane Not Found
+* `404` `Lane Not Found`
+
+## Power Restart
+### Description
+Power Restart the Hermes hardware device
+### URL
+`POST` `/api/multiplug.ext.hermes/power/restart/`
+
+### HTTP Response Codes
+* `200` `OK`
+
+## Power Shutdown
+### Description
+Power Shutdown the Hermes hardware device
+### URL
+`POST` `/api/multiplug.ext.hermes/power/shutdown/`
+
+### HTTP Response Codes
+* `200` `OK`
