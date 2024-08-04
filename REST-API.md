@@ -142,4 +142,4 @@ Returns a Board record
 
 ### HTTP Response Codes
 * `200` `OK` - Will return a blank record if not found
-* `404` `Lane Not Found
+* `404` `Lane Not Found`
