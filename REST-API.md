@@ -30,7 +30,7 @@ Adds a Board to Scan Station Queue
 ### URL
 `POST` `/api/multiplug.ext.hermes/scan/boards/new/`
 ### Data
-* `String` `guid`
+* `String` `guid` [The guid of the lane](#lanes)
 * `String` `boardid`
 * `String` `boardidcreatedby`
 * `Bool` `failedboard`
