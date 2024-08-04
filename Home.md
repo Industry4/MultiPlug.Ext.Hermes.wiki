@@ -42,5 +42,6 @@ The cost of the licence maybe bundled with associated hardware. For example the 
 | IPC CFX Integration                | No*         | Planned                   |
 | REST API for SMEMA control         | No*         | [Planned for OEM Manufacturing Integration](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)|
 | International Language Support     | No          | Future|
- 
 
+## Software Developers
+* [REST API](REST-API)
