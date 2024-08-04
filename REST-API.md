@@ -94,12 +94,12 @@ Adds a Board to This Station Queue
 
 ## Delete a Board
 ### Description
-Deletes a Board
+Deletes a Board - **TODO** This is currently useless as you need the Board Guid which is currently not public. You could use TopBarcode or BottomBarcode [Board Query](#board-query) to get the Board Guid however.
 ### URL
 `POST` `/api/multiplug.ext.hermes/boards/delete/`
 ### Data
 * `String` `guid` - The [Guid](#lanes) of the lane
-* `String` `id` - The Board ID
+* `String` `id` - The Board Guid
 * `String` `q` - Options are `q-this` , `q-scan`
 
 ### HTTP Response Codes
