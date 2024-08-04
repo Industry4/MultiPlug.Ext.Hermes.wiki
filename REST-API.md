@@ -6,6 +6,7 @@
 * [Lanes](#lanes)
 * [Add Board to Scan Station](#add-board-to-scan-station)
 * [Add Board to This Station](#add-board-to-this-station)
+* [Delete a Board](#delete-a-board)
 
 ## Lanes
 ### Description
@@ -31,7 +32,7 @@ Adds a Board to Scan Station Queue
 ### URL
 `POST` `/api/multiplug.ext.hermes/scan/boards/new/`
 ### Data
-* `String` `guid` [The guid of the lane](#lanes)
+* `String` `guid` - The [Guid](#lanes) of the lane
 * `String` `boardid`
 * `String` `boardidcreatedby`
 * `Bool` `failedboard`
@@ -62,7 +63,7 @@ Adds a Board to This Station Queue
 ### URL
 `POST` `/api/multiplug.ext.hermes/this/boards/new/`
 ### Data
-* `String` `guid` [The guid of the lane](#lanes)
+* `String` `guid` - The [Guid](#lanes) of the lane
 * `String` `boardid`
 * `String` `boardidcreatedby`
 * `Bool` `failedboard`
@@ -86,3 +87,17 @@ Adds a Board to This Station Queue
 * `200` `OK`
 * `404` `Lane Not Found`
 * `422` `Unprocessed`
+
+## Delete a Board
+### Description
+Deletes a Board
+### URL
+`POST` `/api/multiplug.ext.hermes/boards/delete/`
+### Data
+* `String` `guid` - The [Guid](#lanes) of the lane
+* `String` `id` - The Board ID
+* `String` `q` - Options are `q-this` , `q-scan`
+
+### HTTP Response Codes
+* `200` `OK`
+* `404` `Lane Not Found, Board ID Not Found`
