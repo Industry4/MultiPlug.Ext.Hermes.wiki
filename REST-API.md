@@ -1,5 +1,10 @@
+## Known Issues
+* [See MultiPlug issue #66](https://github.com/British-Systems/MultiPlug/issues/66)
+* [These are work in progress](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)
+
 ## Index
 * [Lanes](#lanes)
+* [Add Board to Scan Station](#add-board-to-scan-station)
 
 ## Lanes
 ### Description
@@ -18,3 +23,34 @@ Returns the Lanes
 ```
 ### HTTP Response Codes
 * `200` `OK`
+
+## Add Board to Scan Station
+### Description
+Adds a Board to Scan Station Queue
+### URL
+`POST` `/api/multiplug.ext.hermes/scan/boards/new/`
+### Data
+* `String` `guid`
+* `String` `boardid`
+* `String` `boardidcreatedby`
+* `Bool` `failedboard`
+* `String` `producttypeid`
+* `Bool` `flippedboard`
+* `String` `topbarcode`
+* `String` `bottombarcode`
+* `String` `length`
+* `String` `width`
+* `String` `thickness`
+* `String` `conveyorspeed`
+* `String` `topclearanceheight`
+* `String` `bottomclearanceheight`
+* `String` `weight`
+* `String` `workorderid`
+* `String` `batchid`
+* `Int` `route`
+* `Int` `action`
+
+### HTTP Response Codes
+* `200` `OK`
+* `404` `Lane Not Found`
+* `422` `Unprocessed`
