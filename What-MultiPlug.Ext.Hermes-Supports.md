@@ -1,4 +1,4 @@
-You can cross reference the IPC-HERMES-9852 features prefixed with a number with [the specification document.](https://www.the-hermes-standard.info/wp-content/uploads/The_Hermes_Standard_Version_1_5.pdf)
+You can cross reference the IPC-HERMES-9852 features prefixed with a number with [the specification document.](https://www.the-hermes-standard.info/wp-content/uploads/The_Hermes_Standard_Version_1_5.1.pdf)
 
 ### 2.3 Machine-to-Machine Communication (Horizontal Channel)
 
