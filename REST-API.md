@@ -3,7 +3,7 @@
 * [These are work in progress](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)
 
 ## Index
-* [Lanes](#lanes)
+* [Lanes List](#lanes)
 * [Add Board to Scan Station](#add-board-to-scan-station)
 * [Add Board to This Station](#add-board-to-this-station)
 * [Delete a Board](#delete-a-board)
