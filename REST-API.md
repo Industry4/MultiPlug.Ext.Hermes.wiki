@@ -7,6 +7,7 @@
 * [Add Board to Scan Station](#add-board-to-scan-station)
 * [Add Board to This Station](#add-board-to-this-station)
 * [Delete a Board](#delete-a-board)
+* [Board Query](#board-query)
 
 ## Lanes
 ### Description
@@ -101,3 +102,44 @@ Deletes a Board
 ### HTTP Response Codes
 * `200` `OK`
 * `404` `Lane Not Found, Board ID Not Found`
+
+## Board Query
+### Description
+Returns a Board record
+### URL
+`GET` `/api/multiplug.ext.hermes/boards/query/`
+### Data
+* `String` `lane` - The [Guid](#lanes) of the lane
+* `String` `q` - Options are `scan` , `this`, `down`
+* `String` `topbarcode` - Optional
+* `String` `bottombarcode` - Optional
+
+### JSON Response Example
+```
+{
+  "boardId": "fred",
+  "boardIdCreatedBy": "Conveyor",
+  "failedBoard": 0,
+  "productTypeId": "typr",
+  "flippedBoard": 0,
+  "topBarcode": "1234",
+  "bottomBarcode": "",
+  "length": 77.0,
+  "width": 123.0,
+  "thickness": 0.0,
+  "conveyorSpeed": 0.0,
+  "topClearanceHeight": 0.0,
+  "bottomClearanceHeight": 0.0,
+  "weight": 0.0,
+  "workOrderId": "workorder",
+  "batchId": "batchid",
+  "route": 0,
+  "action": 3,
+  "guid": "08e4ba30-e0ac-47da-aaae-3533202e52a3",
+  "subBoards": []
+}
+```
+
+### HTTP Response Codes
+* `200` `OK` - Will return a blank record if not found
+* `404` `Lane Not Found
