@@ -12,6 +12,33 @@
 * [Power Restart the Hermes hardware device](#power-restart)
 * [Power Shutdown the Hermes hardware device](#power-shutdown)
 
+## REST URLs
+### Up
+* `GET` `/up/boards/all/`
+* `GET` `/up/boards/forecast/`
+
+### This
+* `POST` `/this/boards/new/`
+* `POST` `/this/boards/delete/`
+* `GET` `/this/boards/all/`
+* `GET` `/this/boards/first/`
+* `GET` `/this/boards/last/`
+
+### Down
+* `POST` `/down/boards/new/`
+* `POST` `/down/boards/delete/`
+* `GET` `/down/boards/all/`
+* `GET` `/down/boards/first/`
+* `GET` `/down/boards/last/`
+
+### Scan
+* `POST` `/scan/boards/new/`
+* `POST` `/scan/boards/delete/`
+* `GET` `/scan/boards/all/`
+* `GET` `/scan/boards/first/`
+* `GET` `/scan/boards/last/`
+
+
 ## Lanes
 ### Description
 Returns the Lanes
