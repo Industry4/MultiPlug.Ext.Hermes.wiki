@@ -36,12 +36,12 @@ Adds a Board to Scan Station Queue
 ### URL
 `POST` `/api/multiplug.ext.hermes/scan/boards/new/`
 ### Data
-* `String` `guid` - The [Guid](#lanes) of the lane
+* `String` `lane` - The [Guid](#lanes) of the lane
 * `String` `boardid`
 * `String` `boardidcreatedby`
-* `Bool` `failedboard`
+* `Int` `failedboard`
 * `String` `producttypeid`
-* `Bool` `flippedboard`
+* `Int` `flippedboard`
 * `String` `topbarcode`
 * `String` `bottombarcode`
 * `String` `length`
@@ -67,12 +67,12 @@ Adds a Board to This Station Queue
 ### URL
 `POST` `/api/multiplug.ext.hermes/this/boards/new/`
 ### Data
-* `String` `guid` - The [Guid](#lanes) of the lane
+* `String` `lane` - The [Guid](#lanes) of the lane
 * `String` `boardid`
 * `String` `boardidcreatedby`
-* `Bool` `failedboard`
+* `Int` `failedboard`
 * `String` `producttypeid`
-* `Bool` `flippedboard`
+* `Int` `flippedboard`
 * `String` `topbarcode`
 * `String` `bottombarcode`
 * `String` `length`
