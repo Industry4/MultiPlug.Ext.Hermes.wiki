@@ -13,7 +13,7 @@
 * [Power Shutdown the Hermes hardware device](#power-shutdown)
 
 ## REST URLs
-### Up
+### [Up](REST API Up)
 * `GET` `/up/boards/all/`
 * `GET` `/up/boards/forecast/`
 
