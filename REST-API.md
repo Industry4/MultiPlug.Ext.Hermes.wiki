@@ -13,7 +13,7 @@
 * [Power Shutdown the Hermes hardware device](#power-shutdown)
 
 ## REST URLs
-### [Up](REST-API-Lanes)
+### [Lanes](REST-API-Lanes)
 * `GET` `/lanes/`
 
 ### [Up](REST-API-Up)
