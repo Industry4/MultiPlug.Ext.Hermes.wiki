@@ -16,7 +16,7 @@
 ### [Lanes](REST-API-Lanes)
 * `GET` `/lanes/`
 
-### [Lanes](REST-API-SMEMA)
+### [SMEMA](REST-API-SMEMA)
 * `GET` `/smema/`
 * `GET` `/smema/up/`
 * `GET` `/smema/down/`
