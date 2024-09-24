@@ -16,7 +16,13 @@
 ### [Lanes](REST-API-Lanes)
 * `GET` `/lanes/`
 
+### [Lanes](REST-API-SMEMA)
+* `GET` `/smema/`
+* `GET` `/smema/up/`
+* `GET` `/smema/down/`
+
 ### [Up](REST-API-Up)
+* `GET` `POST` `/up/smema/`
 * `GET` `/up/boards/all/`
 * `GET` `/up/boards/forecast/`
 
@@ -28,6 +34,7 @@
 * `GET` `/this/boards/last/`
 
 ### [Down](REST-API-Down)
+* `GET` `POST` `/down/smema/`
 * `POST` `/down/boards/new/`
 * `POST` `/down/boards/delete/`
 * `GET` `/down/boards/all/`
