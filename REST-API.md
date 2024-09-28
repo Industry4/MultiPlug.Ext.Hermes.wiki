@@ -119,21 +119,3 @@ Restart Hermes Connections of both Upstream and Downstream
 ### HTTP Response Codes
 * `200` `OK`
 * `404` `Lane Not Found`
-
-## Power Restart
-### Description
-Power Restart the Hermes hardware device
-### URL
-`POST` `/api/multiplug.ext.hermes/power/restart/`
-
-### HTTP Response Codes
-* `200` `OK`
-
-## Power Shutdown
-### Description
-Power Shutdown the Hermes hardware device
-### URL
-`POST` `/api/multiplug.ext.hermes/power/shutdown/`
-
-### HTTP Response Codes
-* `200` `OK`
