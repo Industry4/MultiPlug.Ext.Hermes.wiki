@@ -1,0 +1,17 @@
+## Restart
+### Description
+Power Restart the Hermes hardware device
+### URL
+`POST` `/api/multiplug.ext.hermes/power/restart/`
+
+### HTTP Response Codes
+* `200` `OK`
+
+## Shutdown
+### Description
+Power Shutdown the Hermes hardware device
+### URL
+`POST` `/api/multiplug.ext.hermes/power/shutdown/`
+
+### HTTP Response Codes
+* `200` `OK`
