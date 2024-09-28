@@ -10,7 +10,7 @@ Returns All the SMEMA I/O States
 ### URL
 `GET` `/api/multiplug.ext.hermes/smema/`
 ### Data
-* `String` `lane` Optional. [Guid of the lane](REST-API-Lanes). If not specified then first lane will be used.
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
 ```
 {
@@ -35,7 +35,7 @@ Returns the Upstream SMEMA I/O States
 ### URL
 `GET` `/api/multiplug.ext.hermes/smema/up/`
 ### Data
-* `String` `lane` Optional. [Guid of the lane](REST-API-Lanes). If not specified then first lane will be used.
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
 ```
 {
@@ -53,7 +53,7 @@ Returns the Downstream SMEMA I/O States
 ### URL
 `GET` `/api/multiplug.ext.hermes/smema/down/`
 ### Data
-* `String` `lane` Optional. [Guid of the lane](REST-API-Lanes). If not specified then first lane will be used.
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
 ```
 {
