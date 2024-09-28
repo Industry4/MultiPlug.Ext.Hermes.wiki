@@ -26,19 +26,19 @@
 * `GET` `/smema/up/`
 * `GET` `/smema/down/`
 
-### [Up](REST-API-Up)
+### [Up](REST-API-Up)stream
 * `GET` `POST` `/up/smema/`
 * `GET` `/up/boards/all/`
 * `GET` `/up/boards/forecast/`
 
-### [This](REST-API-This)
+### [This](REST-API-This) Station
 * `POST` `/this/boards/new/`
 * `POST` `/this/boards/delete/`
 * `GET` `/this/boards/all/`
 * `GET` `/this/boards/first/`
 * `GET` `/this/boards/last/`
 
-### [Down](REST-API-Down)
+### [Down](REST-API-Down)stream
 * `GET` `POST` `/down/smema/`
 * `POST` `/down/boards/new/`
 * `POST` `/down/boards/delete/`
@@ -46,7 +46,7 @@
 * `GET` `/down/boards/first/`
 * `GET` `/down/boards/last/`
 
-### [Scan](REST-API-Scan)
+### [Scan](REST-API-Scan) Station
 * `POST` `/scan/boards/new/`
 * `POST` `/scan/boards/delete/`
 * `GET` `/scan/boards/all/`
