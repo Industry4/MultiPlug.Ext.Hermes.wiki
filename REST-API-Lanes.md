@@ -4,7 +4,7 @@
 
 ## Lanes
 ### Description
-Returns the Lanes
+Returns the Lanes. Contains the Guid which is used to select the Lane for all API calls.
 ### URL
 `GET` `/api/multiplug.ext.hermes/lanes/`
 ### JSON Response Example
