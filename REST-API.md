@@ -11,8 +11,8 @@
 * [Restart Hermes Connections](#restart-hermes-connections)
 * [Power Restart the Hermes hardware device](#power-restart)
 * [Power Shutdown the Hermes hardware device](#power-shutdown)
-* [Lanes](#lanes)
-* [SMEMA](#smema)
+* [Lanes](#lanes) List
+* [SMEMA](#smema) I/O States
 * [Up](#up)stream
 * [This](#this) Station
 * [Down](#down)stream
