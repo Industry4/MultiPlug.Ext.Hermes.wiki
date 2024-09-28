@@ -11,6 +11,8 @@
 Returns the SMEMA Machine Ready I/O State
 ### URL
 `GET` `/api/multiplug.ext.hermes/up/smema/`
+### Data
+* `String` `lane` Optional. If not specified then first lane will be used.
 ### JSON Response Example
 ```
 {
