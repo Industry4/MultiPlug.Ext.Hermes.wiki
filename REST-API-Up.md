@@ -29,10 +29,11 @@ Sets the SMEMA Machine Ready I/O State
 `POST` `/api/multiplug.ext.hermes/up/smema/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+* `Bool` `ready` Options: `true` `false`
 ### JSON Response Example
 ```
 {
-    "ready": false
+    "ready": true
 }
 ```
 ### HTTP Response Codes
