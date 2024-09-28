@@ -2,6 +2,7 @@
 
 ## Index
 * [Add Board](#add-board)
+* [Delete Board](#delete-board)
 
 ## Add Board
 ### Description
@@ -33,3 +34,18 @@ Adds a Board to This Station Queue
 * `200` `OK`
 * `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `422` `Unprocessed` - Missing Compulsory Value
+
+## Delete Board
+### Description
+Deletes a Board from the This Station Queue
+### URL
+`POST` `/api/multiplug.ext.hermes/this/boards/delete/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+* `String` `guid` The Guid of the Board
+
+### HTTP Response Codes
+* `200` `OK`
+* `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `422` `Unprocessed` - Missing Board Guid
+* `422` `Unprocessed` - Board Not Found
