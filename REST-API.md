@@ -55,20 +55,9 @@
 * `POST` `/power/restart/`
 * `POST` `/power/shutdown/`
 
+### [Hermes](REST-API-Hermes)
+* `POST` `/hermes/connection/restart`
 
-## Delete a Board
-### Description
-Deletes a Board - **TODO** This is currently useless as you need the Board Guid which is currently not public. You could use TopBarcode or BottomBarcode [Board Query](#board-query) to get the Board Guid however.
-### URL
-`POST` `/api/multiplug.ext.hermes/boards/delete/`
-### Data
-* `String` `guid` - The [Guid](#lanes) of the lane
-* `String` `id` - The Board Guid
-* `String` `q` - Options are `q-this` , `q-scan`
-
-### HTTP Response Codes
-* `200` `OK`
-* `404` `Lane Not Found, Board ID Not Found`
 
 ## Board Query
 ### Description
