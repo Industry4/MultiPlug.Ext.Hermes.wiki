@@ -10,6 +10,7 @@
 * [Restart Hermes Connections](#restart-hermes-connections)
 * [Power Restart the Hermes hardware device](#power-restart)
 * [Power Shutdown the Hermes hardware device](#power-shutdown)
+* [API Home Prefix](#api-home)
 * [Lanes](#lanes) List
 * [SMEMA](#smema) I/O States
 * [Up](#up)stream
@@ -18,6 +19,12 @@
 * [Scan](#scan) Station
 
 ## REST URLs
+### API Home
+To access the API all calls should be prefixed with:
+
+* `/api/MultiPlug.Ext.Hermes` For example `http://192.168.1.1/api/MultiPlug.Ext.Hermes`
+
+
 ### [Lanes](REST-API-Lanes)
 * `GET` `/lanes/`
 
