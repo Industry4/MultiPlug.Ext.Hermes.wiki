@@ -26,3 +26,35 @@ Returns All the SMEMA I/O States
 ```
 ### HTTP Response Codes
 * `200` `OK`
+
+## Up
+### Description
+Returns the Upstream SMEMA I/O States
+### URL
+`GET` `/api/multiplug.ext.hermes/smema/up/`
+### JSON Response Example
+```
+{
+    "ready": false,
+    "good": false,
+    "bad": false
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+
+## Down
+### Description
+Returns the Downstream SMEMA I/O States
+### URL
+`GET` `/api/multiplug.ext.hermes/smema/down/`
+### JSON Response Example
+```
+{
+    "ready": false,
+    "good": false,
+    "bad": false
+}
+```
+### HTTP Response Codes
+* `200` `OK`
