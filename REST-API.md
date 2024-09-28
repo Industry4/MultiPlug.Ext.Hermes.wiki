@@ -10,10 +10,10 @@
 * [Power Shutdown the Hermes hardware device](#power-shutdown)
 * [Lanes](#lanes) List
 * [SMEMA](#smema) I/O States
-* [Up](#up)stream
-* [This](#this) Station
-* [Down](#down)stream
-* [Scan](#scan) Station
+* [Up](#upstream)stream
+* [This](#thisstation) Station
+* [Down](#downstream)stream
+* [Scan](#scan-station) Station
 * [Power](#power) Off or Cycle the hardware device
 
 ## REST URLs
