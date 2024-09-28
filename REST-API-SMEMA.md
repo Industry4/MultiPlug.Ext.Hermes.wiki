@@ -1,10 +1,10 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
-* [All SMEMA I/O States](#Lanes)
-* [Upstream SMEMA I/O States](#Lanes)
-* [Downstream SMEMA I/O States](#Lanes)
+* [All](#all) SMEMA I/O States
+* [Upstream](#up) SMEMA I/O States
+* [Downstream](#down) SMEMA I/O States
 
-## All SMEMA I/O States
+## All
 ### Description
 Returns All the SMEMA I/O States
 ### URL
