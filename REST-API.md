@@ -11,6 +11,12 @@
 * [Restart Hermes Connections](#restart-hermes-connections)
 * [Power Restart the Hermes hardware device](#power-restart)
 * [Power Shutdown the Hermes hardware device](#power-shutdown)
+* [Lanes](#REST-API-Lanes)
+* [SMEMA](#REST-API-SMEMA)
+* [Up](#REST-API-Up)
+* [This](#REST-API-This)
+* [Down](#REST-API-Down)
+* [Scan](#REST-API-Scan)
 
 ## REST URLs
 ### [Lanes](REST-API-Lanes)
