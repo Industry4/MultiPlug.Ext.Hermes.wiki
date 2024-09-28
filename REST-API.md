@@ -40,7 +40,6 @@
 
 ### [Down](REST-API-Down)stream
 * `GET` `POST` `/down/smema/`
-* `POST` `/down/boards/new/`
 * `POST` `/down/boards/delete/`
 * `GET` `/down/boards/all/`
 * `GET` `/down/boards/first/`
