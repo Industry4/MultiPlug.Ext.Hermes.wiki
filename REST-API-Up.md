@@ -11,7 +11,7 @@ Returns the SMEMA Machine Ready I/O State
 ### URL
 `GET` `/api/multiplug.ext.hermes/up/smema/`
 ### Data
-* `String` `lane` Optional. If not specified then first lane will be used.
+* `String` `lane` Optional. [Guid of the lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
 ```
 {
@@ -27,6 +27,8 @@ Returns the SMEMA Machine Ready I/O State
 Sets the SMEMA Machine Ready I/O State
 ### URL
 `POST` `/api/multiplug.ext.hermes/up/smema/`
+### Data
+* `String` `lane` Optional. [Guid of the lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
 ```
 {
