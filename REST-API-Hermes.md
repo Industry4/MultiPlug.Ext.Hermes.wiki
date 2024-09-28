@@ -1,4 +1,6 @@
 [<<- Back to REST API Home](REST-API)
+## Index
+* [Lanes](#restart-hermes-connections)
 
 ## Restart Hermes Connections
 ### Description
