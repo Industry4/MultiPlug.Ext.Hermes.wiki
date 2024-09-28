@@ -14,6 +14,7 @@
 * [This](#this) Station
 * [Down](#down)stream
 * [Scan](#scan) Station
+* [Power](#power) Off or Cycle the hardware device
 
 ## REST URLs
 ### [Lanes](REST-API-Lanes)
@@ -49,6 +50,11 @@
 * `GET` `/scan/boards/all/`
 * `GET` `/scan/boards/first/`
 * `GET` `/scan/boards/last/`
+
+### [Power](REST-API-Power)
+* `POST` `/api/multiplug.ext.hermes/power/restart/`
+* `POST` `/api/multiplug.ext.hermes/power/shutdown/`
+
 
 ## Delete a Board
 ### Description
