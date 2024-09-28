@@ -4,7 +4,7 @@
 ### Description
 Restart Hermes Connections of both Upstream and Downstream
 ### URL
-`POST` `/api/multiplug.ext.hermes/lane/restart/*` Replace * for the [Guid](#lanes) of the lane
+`POST` `/api/multiplug.ext.hermes/lane/restart/*` Replace * for the [Guid of the Lane](REST-API-Lanes) of the lane
 
 ### HTTP Response Codes
 * `200` `OK`
