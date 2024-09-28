@@ -1,3 +1,5 @@
+[<<- Back to REST API Home](REST-API)
+
 ## Restart Hermes Connections
 ### Description
 Restart Hermes Connections of both Upstream and Downstream
