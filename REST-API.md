@@ -52,8 +52,8 @@
 * `GET` `/scan/boards/last/`
 
 ### [Power](REST-API-Power)
-* `POST` `/api/multiplug.ext.hermes/power/restart/`
-* `POST` `/api/multiplug.ext.hermes/power/shutdown/`
+* `POST` `/power/restart/`
+* `POST` `/power/shutdown/`
 
 
 ## Delete a Board
