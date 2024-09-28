@@ -1,3 +1,8 @@
+[<<- Back to REST API Home](REST-API)
+## Index
+* [Restart](#restart)
+* [Shutdown](#shutdown)
+
 ## Restart
 ### Description
 Power Restart the Hermes hardware device
