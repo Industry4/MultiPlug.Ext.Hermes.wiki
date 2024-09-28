@@ -1,9 +1,9 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
-* [Get SMEMA Machine Ready I/O State](#smema-machine-ready)
+* [SMEMA Machine Ready I/O State](#smema-machine-ready)
 * [Set SMEMA Machine Ready I/O State](#set-smema-machine-ready)
-* [Get All Boards](#up)
-* [Get any Board forecast](#down)
+* [All Boards](#up)
+* [Any Board forecast](#down)
 
 ## SMEMA Machine Ready
 ### Description
