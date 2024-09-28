@@ -3,11 +3,6 @@
 * [These are work in progress](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)
 
 ## Index
-* [Delete a Board](#delete-a-board)
-* [Board Query](#board-query)
-* [Restart Hermes Connections](#restart-hermes-connections)
-* [Power Restart the Hermes hardware device](#power-restart)
-* [Power Shutdown the Hermes hardware device](#power-shutdown)
 * [Lanes](#lanes) List
 * [SMEMA](#smema) I/O States
 * [Up](#upstream)stream
