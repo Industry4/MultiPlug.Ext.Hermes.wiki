@@ -13,10 +13,10 @@
 * [Power Shutdown the Hermes hardware device](#power-shutdown)
 * [Lanes](#REST-API-Lanes)
 * [SMEMA](#REST-API-SMEMA)
-* [Up](#REST-API-Up)
-* [This](#REST-API-This)
-* [Down](#REST-API-Down)
-* [Scan](#REST-API-Scan)
+* [Up](#REST-API-Up)stream
+* [This](#REST-API-This) Station
+* [Down](#REST-API-Down)stream
+* [Scan](#REST-API-Scan) Station
 
 ## REST URLs
 ### [Lanes](REST-API-Lanes)
