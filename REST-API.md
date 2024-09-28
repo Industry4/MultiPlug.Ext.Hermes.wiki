@@ -98,13 +98,3 @@ Returns a Board record
 ### HTTP Response Codes
 * `200` `OK` - Will return a blank record if not found
 * `404` `Lane Not Found`
-
-## Restart Hermes Connections
-### Description
-Restart Hermes Connections of both Upstream and Downstream
-### URL
-`POST` `/api/multiplug.ext.hermes/lane/restart/*` Replace * for the [Guid](#lanes) of the lane
-
-### HTTP Response Codes
-* `200` `OK`
-* `404` `Lane Not Found`
