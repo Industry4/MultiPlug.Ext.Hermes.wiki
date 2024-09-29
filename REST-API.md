@@ -33,6 +33,7 @@
 * `GET` `/this/boards/all/`
 * `GET` `/this/boards/first/`
 * `GET` `/this/boards/last/`
+* `GET` `/this/boards/query/`
 
 ### [Down](REST-API-Down)stream
 * `GET` `POST` `/down/smema/`
@@ -40,6 +41,7 @@
 * `GET` `/down/boards/all/`
 * `GET` `/down/boards/first/`
 * `GET` `/down/boards/last/`
+* `GET` `/down/boards/query/`
 
 ### [Scan](REST-API-Scan) Station
 * `POST` `/scan/boards/new/`
@@ -47,6 +49,7 @@
 * `GET` `/scan/boards/all/`
 * `GET` `/scan/boards/first/`
 * `GET` `/scan/boards/last/`
+* `GET` `/scan/boards/query/`
 
 ### [Power](REST-API-Power)
 * `POST` `/power/restart/`
