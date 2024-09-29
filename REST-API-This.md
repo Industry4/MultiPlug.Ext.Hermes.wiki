@@ -91,7 +91,7 @@ Returns all Boards from This Station Queue
 
 ## First Board
 ### Description
-Returns the first board from This Station Queue
+Returns the First Board from This Station Queue
 ### URL
 `GET` `/this/boards/first/`
 ### Data
@@ -126,7 +126,7 @@ Returns the first board from This Station Queue
 
 ## Last Board
 ### Description
-Returns the last board from This Station Queue
+Returns the Last Board from This Station Queue
 ### URL
 `GET` `/this/boards/last/`
 ### Data
