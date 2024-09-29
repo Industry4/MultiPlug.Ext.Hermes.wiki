@@ -55,7 +55,7 @@ Deletes a Board from the This Station Queue
 ### Description
 Returns all Boards from This Station Queue
 ### URL
-`POST` `/this/boards/all/`
+`GET` `/this/boards/all/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
