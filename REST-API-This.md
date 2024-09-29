@@ -3,6 +3,7 @@
 ## Index
 * [Add Board](#add-board)
 * [Delete Board](#delete-board)
+* [All Boards](#all-boards)
 
 ## Add Board
 ### Description
@@ -49,3 +50,39 @@ Deletes a Board from the This Station Queue
 * `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `422` `Unprocessed` - Missing Board Guid
 * `422` `Unprocessed` - Board Not Found
+
+## All Boards
+### Description
+Returns all Boards from This Station Queue
+### URL
+`POST` `/this/boards/all/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### JSON Response Example
+```
+[
+    {
+        "guid": "0c6ff39d-7165-445c-8116-187cab84c8fc",
+        "boardId": "5859f008-4328-48e8-99e4-c33a7f7cc3a1",
+        "boardIdCreatedBy": "???UpstreamSimulation",
+        "failedBoard": 1,
+        "productTypeId": "Product Type 01",
+        "flippedBoard": 1,
+        "topBarcode": "0123456789",
+        "bottomBarcode": "9876543210",
+        "length": 2.0,
+        "width": 1.0,
+        "thickness": 3.0,
+        "conveyorSpeed": 4.0,
+        "topClearanceHeight": 5.0,
+        "bottomClearanceHeight": 6.0,
+        "weight": 7.0,
+        "workOrderId": "Work Order 02",
+        "batchId": "0001"
+    }
+]
+```
+
+### HTTP Response Codes
+* `200` `OK`
+* `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
