@@ -4,6 +4,8 @@
 * [Add Board](#add-board)
 * [Delete Board](#delete-board)
 * [All Boards](#all-boards)
+* [First Board](#first-board)
+* [Last Board](#last-board)
 
 ## Add Board
 ### Description
@@ -64,7 +66,7 @@ Returns all Boards from This Station Queue
     {
         "guid": "0c6ff39d-7165-445c-8116-187cab84c8fc",
         "boardId": "5859f008-4328-48e8-99e4-c33a7f7cc3a1",
-        "boardIdCreatedBy": "???UpstreamSimulation",
+        "boardIdCreatedBy": "DEK NeoHorizon",
         "failedBoard": 1,
         "productTypeId": "Product Type 01",
         "flippedBoard": 1,
@@ -85,4 +87,74 @@ Returns all Boards from This Station Queue
 
 ### HTTP Response Codes
 * `200` `OK`
-* `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+
+## First Board
+### Description
+Returns the first board from This Station Queue
+### URL
+`GET` `/this/boards/first/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### JSON Response Example
+```
+{
+    "guid": "0c6ff39d-7165-445c-8116-187cab84c8fc",
+    "boardId": "5859f008-4328-48e8-99e4-c33a7f7cc3a1",
+    "boardIdCreatedBy": "DEK NeoHorizon",
+    "failedBoard": 1,
+    "productTypeId": "Product Type 01",
+    "flippedBoard": 1,
+    "topBarcode": "0123456789",
+    "bottomBarcode": "9876543210",
+    "length": 2.0,
+    "width": 1.0,
+    "thickness": 3.0,
+    "conveyorSpeed": 4.0,
+    "topClearanceHeight": 5.0,
+    "bottomClearanceHeight": 6.0,
+    "weight": 7.0,
+    "workOrderId": "Work Order 02",
+    "batchId": "0001"
+}
+```
+
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `400` `Bad Request` - First Board Not Found
+
+## Last Board
+### Description
+Returns the last board from This Station Queue
+### URL
+`GET` `/this/boards/last/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### JSON Response Example
+```
+{
+    "guid": "0c6ff39d-7165-445c-8116-187cab84c8fc",
+    "boardId": "5859f008-4328-48e8-99e4-c33a7f7cc3a1",
+    "boardIdCreatedBy": "DEK NeoHorizon",
+    "failedBoard": 1,
+    "productTypeId": "Product Type 01",
+    "flippedBoard": 1,
+    "topBarcode": "0123456789",
+    "bottomBarcode": "9876543210",
+    "length": 2.0,
+    "width": 1.0,
+    "thickness": 3.0,
+    "conveyorSpeed": 4.0,
+    "topClearanceHeight": 5.0,
+    "bottomClearanceHeight": 6.0,
+    "weight": 7.0,
+    "workOrderId": "Work Order 02",
+    "batchId": "0001"
+}
+```
+
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `400` `Bad Request` - Last Board Not Found
