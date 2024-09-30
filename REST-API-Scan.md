@@ -36,7 +36,7 @@ Adds a Board to the Scan Station Queue
 
 ### HTTP Response Codes
 * `200` `OK`
-* `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `400` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `422` `Unprocessed` - Missing Compulsory Value
 
 ## Delete Board
