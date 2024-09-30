@@ -7,6 +7,60 @@
 * [Last Board](#last-board)
 * [Query Board](#query-board)
 
+## SMEMA Machine Ready
+### Description
+Returns the SMEMA Good or Bad Board Available I/O State
+### URL
+`GET` `/api/multiplug.ext.hermes/down/smema/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### JSON Response Example
+```
+{
+    "good": false,
+    "bad": false
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+
+## Set SMEMA Machine Ready
+### Description
+Sets the SMEMA Good Board Available
+### URL
+`POST` `/api/multiplug.ext.hermes/down/smema/good/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+* `Bool` `ready` Options: `true` `false`
+### JSON Response Example
+```
+{
+    "good": true
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+
+## Set SMEMA Bad Board Available
+### Description
+Sets the SMEMA Bad Board Available I/O State
+### URL
+`POST` `/api/multiplug.ext.hermes/down/smema/bad/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+* `Bool` `ready` Options: `true` `false`
+### JSON Response Example
+```
+{
+    "bad": true
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+
 ## Delete Board
 ### Description
 Deletes a Board from the Downstream Queue
