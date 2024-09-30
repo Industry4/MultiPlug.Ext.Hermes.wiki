@@ -7,7 +7,7 @@
 * [Last Board](#last-board)
 * [Query Board](#query-board)
 
-## SMEMA Machine Ready
+## SMEMA Board Available
 ### Description
 Returns the SMEMA Good or Bad Board Available I/O State
 ### URL
