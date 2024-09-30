@@ -1,6 +1,9 @@
 [<<- **Back** to REST API Home](REST-API)
 
 ## Index
+* [SMEMA Board Available I/O State](#smema-board-available)
+* [Set SMEMA Good Board Available I/O State](#set-smema-good-board-available)
+* [Set SMEMA Bad Board Available I/O State](#set-smema-bad-board-available)
 * [Delete Board](#delete-board)
 * [All Boards](#all-boards)
 * [First Board](#first-board)
@@ -25,7 +28,7 @@ Returns the SMEMA Good or Bad Board Available I/O State
 * `200` `OK`
 * `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 
-## Set SMEMA Machine Ready
+## Set SMEMA Good Board Available
 ### Description
 Sets the SMEMA Good Board Available
 ### URL
