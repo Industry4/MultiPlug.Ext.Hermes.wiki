@@ -39,7 +39,8 @@ Sets the SMEMA Good Board Available
 ### JSON Response Example
 ```
 {
-    "good": true
+    "good": true,
+    "bad": false
 }
 ```
 ### HTTP Response Codes
@@ -57,6 +58,7 @@ Sets the SMEMA Bad Board Available I/O State
 ### JSON Response Example
 ```
 {
+    "good": false,
     "bad": true
 }
 ```
