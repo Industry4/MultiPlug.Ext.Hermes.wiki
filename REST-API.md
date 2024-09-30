@@ -36,7 +36,9 @@
 * `GET` `/this/boards/query/`
 
 ### [Down](REST-API-Down)stream
-* `GET` `POST` `/down/smema/`
+* `GET` `/down/smema/`
+* `POST` `/down/smema/good/`
+* `POST` `/down/smema/bad/`
 * `POST` `/down/boards/delete/`
 * `GET` `/down/boards/all/`
 * `GET` `/down/boards/first/`
