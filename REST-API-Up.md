@@ -38,7 +38,7 @@ Sets the SMEMA Machine Ready I/O State
 ```
 ### HTTP Response Codes
 * `200` `OK`
-* `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 
 ## All Boards
 ### Description
