@@ -1,4 +1,4 @@
-[<<- Back to REST API Home](REST-API)
+[<<- **Back** to REST API Home](REST-API)
 ## Index
 * [All](#all) SMEMA I/O States
 * [Upstream](#up) SMEMA I/O States
