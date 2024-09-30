@@ -1,4 +1,4 @@
-[<<- Back to REST API Home](REST-API)
+[<<- **Back** to REST API Home](REST-API)
 ## Index
 * [SMEMA Machine Ready I/O State](#smema-machine-ready)
 * [Set SMEMA Machine Ready I/O State](#set-smema-machine-ready)
