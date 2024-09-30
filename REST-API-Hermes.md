@@ -1,4 +1,4 @@
-[<<- Back to REST API Home](REST-API)
+[<<- **Back** to REST API Home](REST-API)
 ## Index
 * [Restart Hermes Connections](#restart-hermes-connections)
 
