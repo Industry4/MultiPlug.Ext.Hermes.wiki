@@ -27,6 +27,7 @@ Returns the SMEMA Good or Bad Board Available I/O State
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `403` `Forbidden` - API Not Enabled
 
 ## Set SMEMA Good Board Available
 ### Description
@@ -46,6 +47,7 @@ Sets the SMEMA Good Board Available
 ### HTTP Response Codes
 * `200` `OK`
 * `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `403` `Forbidden` - API Not Enabled
 
 ## Set SMEMA Bad Board Available
 ### Description
@@ -65,6 +67,7 @@ Sets the SMEMA Bad Board Available I/O State
 ### HTTP Response Codes
 * `200` `OK`
 * `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `403` `Forbidden` - API Not Enabled
 
 ## Delete Board
 ### Description
