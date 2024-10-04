@@ -70,8 +70,14 @@ Returns the Downstream SMEMA I/O States
 ```
 {
     "ready": false,
-    "good": false,
-    "bad": false
+    "good": [
+        false,
+        false
+    ],
+    "bad": [
+        false,
+        false
+    ]
 }
 ```
 ### HTTP Response Codes
