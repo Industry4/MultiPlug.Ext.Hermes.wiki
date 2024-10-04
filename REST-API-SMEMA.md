@@ -14,7 +14,7 @@ Returns All the SMEMA I/O States
 ### JSON Response Example
 ```
 {
-    "upStream": {
+    "upstream": {
         "ready": [
             true,
             true
@@ -22,7 +22,7 @@ Returns All the SMEMA I/O States
         "good": false,
         "bad": false
     },
-    "downStream": {
+    "downstream": {
         "ready": false,
         "good": [
             false,
