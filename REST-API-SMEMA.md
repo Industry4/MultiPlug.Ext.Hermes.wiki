@@ -48,7 +48,10 @@ Returns the Upstream SMEMA I/O States
 ### JSON Response Example
 ```
 {
-    "ready": false,
+    "ready": [
+        true,
+        true
+    ],
     "good": false,
     "bad": false
 }
