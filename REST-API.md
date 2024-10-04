@@ -36,6 +36,7 @@
 * `GET` `/this/boards/first/`
 * `GET` `/this/boards/last/`
 * `GET` `/this/boards/query/`
+* `GET` /this/hermes/servicedescription/
 
 ### [Down](REST-API-Down)stream
 * `GET` `/down/smema/`
