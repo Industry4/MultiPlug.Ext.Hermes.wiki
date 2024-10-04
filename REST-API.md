@@ -60,6 +60,3 @@
 ### [Power](REST-API-Power)
 * `POST` `/power/restart/`
 * `POST` `/power/shutdown/`
-
-### [Hermes](REST-API-Hermes)
-* `POST` `/hermes/connection/restart`
