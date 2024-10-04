@@ -26,8 +26,8 @@
 * `GET` `POST` `/up/smema/`
 * `GET` `/up/boards/all/`
 * `GET` `/up/boards/forecast/`
-* `GET` `up/hermes/servicedescription/`
-* `POST` `up/hermes/connection/restart`
+* `GET` `/up/hermes/servicedescription/`
+* `POST` `/up/hermes/connection/restart`
 
 ### [This](REST-API-This) Station
 * `POST` `/this/boards/new/`
@@ -46,8 +46,8 @@
 * `GET` `/down/boards/first/`
 * `GET` `/down/boards/last/`
 * `GET` `/down/boards/query/`
-* `GET` `down/hermes/servicedescription/`
-* `POST` `down/hermes/connection/restart`
+* `GET` `/down/hermes/servicedescription/`
+* `POST` `/down/hermes/connection/restart`
 
 ### [Scan](REST-API-Scan) Station
 * `POST` `/scan/boards/new/`
