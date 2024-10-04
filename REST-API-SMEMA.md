@@ -15,14 +15,23 @@ Returns All the SMEMA I/O States
 ```
 {
     "upStream": {
-        "ready": false,
+        "ready": [
+            true,
+            true
+        ],
         "good": false,
         "bad": false
     },
     "downStream": {
         "ready": false,
-        "good": false,
-        "bad": false
+        "good": [
+            false,
+            false
+        ],
+        "bad": [
+            false,
+            false
+        ]
     }
 }
 ```
