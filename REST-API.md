@@ -6,7 +6,6 @@
 
 ## Index
 * [Lanes](#lanes) List
-* [SMEMA](#smema) I/O States
 * [Up](#upstream)stream
 * [This](#this-station) Station
 * [Down](#downstream)stream
