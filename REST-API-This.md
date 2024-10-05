@@ -1,9 +1,9 @@
 [<<- **Back** to REST API Home](REST-API)
 
 ## Index
-* [All SMEMA](#all=smema) SMEMA I/O States
-* [Upstream SMEMA](#up-smema) SMEMA I/O States
-* [Downstream SMEMA](#smema-down) SMEMA I/O States
+* [All SMEMA](#smema-all) SMEMA I/O States
+* [Upstream SMEMA](#smema-upstream) SMEMA I/O States
+* [Downstream SMEMA](#smema-downstream) SMEMA I/O States
 * [Add Board](#add-board)
 * [Delete Board](#delete-board)
 * [All Boards](#all-boards)
