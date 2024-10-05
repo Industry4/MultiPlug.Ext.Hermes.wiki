@@ -30,6 +30,9 @@
 * `POST` `/up/hermes/connection/restart`
 
 ### [This](REST-API-This) Station
+* `GET` `/this/smema/`
+* `GET` `/this/smema/up/`
+* `GET` `/this/smema/down/`
 * `POST` `/this/boards/new/`
 * `POST` `/this/boards/delete/`
 * `GET` `/this/boards/all/`
