@@ -1,12 +1,94 @@
 [<<- **Back** to REST API Home](REST-API)
 
 ## Index
+* [All SMEMA](#all=smema) SMEMA I/O States
+* [Upstream SMEMA](#up-smema) SMEMA I/O States
+* [Downstream SMEMA](#smema-down) SMEMA I/O States
 * [Add Board](#add-board)
 * [Delete Board](#delete-board)
 * [All Boards](#all-boards)
 * [First Board](#first-board)
 * [Last Board](#last-board)
 * [Query Board](#query-board)
+
+## All SMEMA
+### Description
+Returns All the SMEMA I/O States
+### URL
+`GET` `/api/multiplug.ext.hermes/smema/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### JSON Response Example
+```
+{
+    "upstream": {
+        "ready": [
+            true,
+            true
+        ],
+        "good": false,
+        "bad": false
+    },
+    "downstream": {
+        "ready": false,
+        "good": [
+            false,
+            false
+        ],
+        "bad": [
+            false,
+            false
+        ]
+    }
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+
+## Upstream SMEMA
+### Description
+Returns the Upstream SMEMA I/O States
+### URL
+`GET` `/api/multiplug.ext.hermes/smema/up/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### JSON Response Example
+```
+{
+    "ready": [
+        true,
+        true
+    ],
+    "good": false,
+    "bad": false
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+
+## Downstream SMEMA
+### Description
+Returns the Downstream SMEMA I/O States
+### URL
+`GET` `/api/multiplug.ext.hermes/smema/down/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### JSON Response Example
+```
+{
+    "ready": false,
+    "good": [
+        false,
+        false
+    ],
+    "bad": [
+        false,
+        false
+    ]
+}
+```
+### HTTP Response Codes
+* `200` `OK`
 
 ## Add Board
 ### Description
