@@ -13,6 +13,7 @@
 * [Last Board](#last-board)
 * [Query Board](#query-board)
 #### Hermes
+* [Hermes Service Description](#hermes-service-description)
 
 ## All SMEMA
 ### Description
@@ -284,3 +285,44 @@ Note: Either `guid`, `topbarcode` or `bottombarcode` should be used.
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Board Not Found
+
+## Hermes Service Description
+### Description
+Returns the Hermes Service Description for this machine
+### URL
+`GET` `/this/hermes/servicedescription/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### JSON Response Example
+```
+{
+    "upstream": {
+        "machineId": "Conveyor",
+        "laneId": 1,
+        "interfaceId": "UpInterface",
+        "version": "1.5",
+        "supportedFeatures": {
+            "featureCheckAliveResponse": true,
+            "featureBoardForecast": true,
+            "featureQueryBoardInfo": true,
+            "featureCommand": true
+        }
+    },
+    "downstream": {
+        "machineId": "Conveyor",
+        "laneId": 1,
+        "interfaceId": "DownInterface",
+        "version": "1.5",
+        "supportedFeatures": {
+            "featureCheckAliveResponse": true,
+            "featureBoardForecast": true,
+            "featureSendBoardInfo": true,
+            "featureCommand": true
+        }
+    }
+}
+```
+
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
