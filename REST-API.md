@@ -17,11 +17,6 @@
 ### [Lanes](REST-API-Lanes)
 * `GET` `/lanes/`
 
-### [SMEMA](REST-API-SMEMA)
-* `GET` `/smema/`
-* `GET` `/smema/up/`
-* `GET` `/smema/down/`
-
 ### [Up](REST-API-Up)stream
 * `GET` `POST` `/up/smema/`
 * `GET` `/up/boards/all/`
