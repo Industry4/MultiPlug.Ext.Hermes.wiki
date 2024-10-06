@@ -8,6 +8,7 @@
 * [Board Forecast](#board-forecast)
 #### Hermes
 * [Hermes Service Description](#hermes-service-description)
+* [Restart Hermes Connection](#restart-hermes-connection)
 
 ## SMEMA Machine Ready
 ### Description
@@ -126,3 +127,13 @@ Returns the Hermes Service Description from the Upstream Connection
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Service Description not received.
+
+## Restart Hermes Connection
+### Description
+Reconnects the Upstream Hermes connection
+### URL
+`POST` `/up/hermes/connection/restart`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### HTTP Response Codes
+* `200` `OK`
