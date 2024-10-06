@@ -1,9 +1,13 @@
 [<<- **Back** to REST API Home](REST-API)
 ## Index
+#### SMEMA
 * [SMEMA Machine Ready I/O State](#smema-machine-ready)
+#### Boards
 * [Set SMEMA Machine Ready I/O State](#set-smema-machine-ready)
 * [All Boards](#all-boards)
 * [Board Forecast](#board-forecast)
+#### Hermes
+* [Hermes Service Description](#hermes-service-description)
 
 ## SMEMA Machine Ready
 ### Description
