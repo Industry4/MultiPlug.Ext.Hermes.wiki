@@ -38,6 +38,7 @@ Adds a Board to the Scan Station Queue
 * `200` `OK`
 * `400` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `422` `Unprocessed` - Missing Compulsory Value
+* `403` `Forbidden` - API Not Enabled
 
 ## Delete Board
 ### Description
@@ -53,6 +54,7 @@ Deletes a Board from the Scan Station Queue
 * `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `422` `Unprocessed` - Missing Board Guid
 * `422` `Unprocessed` - Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## All Boards
 ### Description
@@ -89,6 +91,7 @@ Returns all Boards from Scan Station Queue
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `403` `Forbidden` - API Not Enabled
 
 ## First Board
 ### Description
@@ -124,6 +127,7 @@ Returns the First Board from Scan Station Queue
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - First Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## Last Board
 ### Description
@@ -159,6 +163,7 @@ Returns the Last Board from Scan Station Queue
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Last Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## Query Board
 ### Description
@@ -199,3 +204,4 @@ Note: Either `guid`, `topbarcode` or `bottombarcode` should be used.
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Board Not Found
+* `403` `Forbidden` - API Not Enabled
