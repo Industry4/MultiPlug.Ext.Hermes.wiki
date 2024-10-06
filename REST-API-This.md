@@ -48,6 +48,7 @@ Returns All the SMEMA I/O States. For arrays, Index zero(0) is the aggregate res
 ```
 ### HTTP Response Codes
 * `200` `OK`
+* `403` `Forbidden` - API Not Enabled
 
 ## Upstream SMEMA
 ### Description
@@ -69,6 +70,7 @@ Returns the Upstream SMEMA I/O States. For arrays, Index zero(0) is the aggregat
 ```
 ### HTTP Response Codes
 * `200` `OK`
+* `403` `Forbidden` - API Not Enabled
 
 ## Downstream SMEMA
 ### Description
@@ -93,6 +95,7 @@ Returns the Downstream SMEMA I/O States. For arrays, Index zero(0) is the aggreg
 ```
 ### HTTP Response Codes
 * `200` `OK`
+* `403` `Forbidden` - API Not Enabled
 
 ## Add Board
 ### Description
@@ -124,6 +127,7 @@ Adds a Board to This Station Queue
 * `200` `OK`
 * `400` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `422` `Unprocessed` - Missing Compulsory Value
+* `403` `Forbidden` - API Not Enabled
 
 ## Delete Board
 ### Description
@@ -139,6 +143,7 @@ Deletes a Board from the This Station Queue
 * `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `422` `Unprocessed` - Missing Board Guid
 * `422` `Unprocessed` - Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## All Boards
 ### Description
@@ -175,6 +180,7 @@ Returns all Boards from This Station Queue
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `403` `Forbidden` - API Not Enabled
 
 ## First Board
 ### Description
@@ -210,6 +216,7 @@ Returns the First Board from This Station Queue
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - First Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## Last Board
 ### Description
@@ -245,6 +252,7 @@ Returns the Last Board from This Station Queue
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Last Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## Query Board
 ### Description
@@ -285,6 +293,7 @@ Note: Either `guid`, `topbarcode` or `bottombarcode` should be used.
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## Hermes Service Description
 ### Description
@@ -326,3 +335,4 @@ Returns the Hermes Service Description for this machine
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `403` `Forbidden` - API Not Enabled
