@@ -26,6 +26,7 @@ Returns the SMEMA Machine Ready I/O State
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `403` `Forbidden` - API Not Enabled
 
 ## Set SMEMA Machine Ready
 ### Description
@@ -44,6 +45,7 @@ Sets the SMEMA Machine Ready I/O State
 ### HTTP Response Codes
 * `200` `OK`
 * `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `403` `Forbidden` - API Not Enabled
 
 ## All Boards
 ### Description
@@ -72,6 +74,7 @@ Returns all Upstream Boards
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `403` `Forbidden` - API Not Enabled
 
 ## Board Forecast
 ### Description
@@ -98,6 +101,7 @@ Returns any Board Forecast
 * `200` `OK`
 * `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `BadRequest` - Board Forecast Unavailable.
+* `403` `Forbidden` - API Not Enabled
 
 ## Hermes Service Description
 ### Description
@@ -127,6 +131,7 @@ Returns the Hermes Service Description from the Upstream Connection
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Service Description not received.
+* `403` `Forbidden` - API Not Enabled
 
 ## Restart Hermes Connection
 ### Description
@@ -137,3 +142,4 @@ Reconnects the Upstream Hermes connection
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### HTTP Response Codes
 * `200` `OK`
+* `403` `Forbidden` - API Not Enabled
