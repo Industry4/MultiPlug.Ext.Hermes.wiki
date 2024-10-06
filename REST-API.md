@@ -23,34 +23,23 @@
 |                           | `GET` `/up/boards/forecast/` | `POST` `/up/hermes/connection/restart` |
 
 ### [This](REST-API-This) Station
-#### SMEMA
-* `GET` `/this/smema/`
-* `GET` `/this/smema/up/`
-* `GET` `/this/smema/down/`
-#### Boards
-* `POST` `/this/boards/new/`
-* `POST` `/this/boards/delete/`
-* `GET` `/this/boards/all/`
-* `GET` `/this/boards/first/`
-* `GET` `/this/boards/last/`
-* `GET` `/this/boards/query/`
-#### Hermes
-* `GET` `/this/hermes/servicedescription/`
+| SMEMA                     | Boards                        | Hermes                                   |
+| ------------------------- | ----------------------------- | ---------------------------------------- |
+| `GET` `/this/smema/`      | `POST` `/this/boards/new/`    | `GET` `/this/hermes/servicedescription/` |
+| `GET` `/this/smema/up/`   | `POST` `/this/boards/delete/` |                                          |
+| `GET` `/this/smema/down/` | `GET` `/this/boards/all/`     |                                          |
+|                           | `GET` `/this/boards/first/`   |                                          |
+|                           | `GET` `/this/boards/last/`    |                                          |
+|                           | `GET` `/this/boards/query/`   |                                          |
 
 ### [Down](REST-API-Down)stream
-#### SMEMA
-* `GET` `/down/smema/`
-* `POST` `/down/smema/good/`
-* `POST` `/down/smema/bad/`
-#### Boards
-* `POST` `/down/boards/delete/`
-* `GET` `/down/boards/all/`
-* `GET` `/down/boards/first/`
-* `GET` `/down/boards/last/`
-* `GET` `/down/boards/query/`
-#### Hermes
-* `GET` `/down/hermes/servicedescription/`
-* `POST` `/down/hermes/connection/restart`
+| SMEMA                      | Boards                        | Hermes                                   |
+| -------------------------- | ----------------------------- | ---------------------------------------- |
+| `GET` `/down/smema/`       | `POST` `/down/boards/delete/` | `GET` `/down/hermes/servicedescription/` |
+| `POST` `/down/smema/good/` | `GET` `/down/boards/all/`     | `POST` `/down/hermes/connection/restart` |
+| `POST` `/down/smema/bad/`  | `GET` `/down/boards/first/`   |                                          |
+|                            | `GET` `/down/boards/last/`    |                                          |
+|                            | `GET` `/down/boards/query/`   |                                          |
 
 ### [Scan](REST-API-Scan) Station
 #### Boards
