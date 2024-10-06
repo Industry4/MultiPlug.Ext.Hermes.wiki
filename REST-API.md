@@ -1,12 +1,16 @@
 [<<- **Back** to Home](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki/)
 
-## Known Issues
-* [See MultiPlug issue #66](https://github.com/British-Systems/MultiPlug/issues/66)
-* [These are work in progress](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)
+## Notes
+* APIs need to be enabled using the User Interface before use.
+* The APIs will contain a [Rate Limitor](https://www.cloudflare.com/en-gb/learning/bots/what-is-rate-limiting/) so excessive polling of the API is discouraged.
+* This work was completed under [issue 17](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)
 
-## Response Codes for all APIs
+#### HTTP Response Codes for all APIs
 * `403` `Forbidden` - API Not Enabled
 * `503` `Service Unavailable` - The Multiplug is Starting or Shutting down
+
+#### Known Issues
+* [See MultiPlug issue #66](https://github.com/British-Systems/MultiPlug/issues/66)
 
 ## Index
 * [Lanes](#lanes) List
