@@ -197,6 +197,7 @@ Returns the Last Board from the Downstream Queue
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Last Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## Query Board
 ### Description
