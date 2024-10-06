@@ -21,17 +21,6 @@
 | ------------------------- | ---------------------------- | -------------------------------------- |
 | `GET` `POST` `/up/smema/` | `GET` `/up/boards/all/`      | `GET` `/up/hermes/servicedescription/` |
 |                           | `GET` `/up/boards/forecast/` | `POST` `/up/hermes/connection/restart` |
-|                           |                              |                                        |
-
-
-#### SMEMA
-* `GET` `POST` `/up/smema/`
-#### Boards
-* `GET` `/up/boards/all/`
-* `GET` `/up/boards/forecast/`
-#### Hermes
-* `GET` `/up/hermes/servicedescription/`
-* `POST` `/up/hermes/connection/restart`
 
 ### [This](REST-API-This) Station
 #### SMEMA
