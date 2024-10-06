@@ -19,3 +19,4 @@ Returns the Lanes. Contains the Guid which is used to select the Lane for all AP
 ```
 ### HTTP Response Codes
 * `200` `OK`
+* `403` `API Not Enabled`
