@@ -7,7 +7,7 @@
 
 #### HTTP Response Codes for all APIs
 * `403` `Forbidden` - API Not Enabled
-* `503` `Service Unavailable` - The Multiplug is Starting or Shutting down
+* `503` `Service Unavailable` - The Multiplug software is Starting or Shutting down
 
 #### Known Issues
 * [See MultiPlug issue #66](https://github.com/British-Systems/MultiPlug/issues/66)
