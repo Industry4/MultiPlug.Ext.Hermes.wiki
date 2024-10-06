@@ -17,37 +17,47 @@
 * `GET` `/lanes/`
 
 ### [Up](REST-API-Up)stream
+#### SMEMA
 * `GET` `POST` `/up/smema/`
+#### Boards
 * `GET` `/up/boards/all/`
 * `GET` `/up/boards/forecast/`
+#### Hermes
 * `GET` `/up/hermes/servicedescription/`
 * `POST` `/up/hermes/connection/restart`
 
 ### [This](REST-API-This) Station
+#### SMEMA
 * `GET` `/this/smema/`
 * `GET` `/this/smema/up/`
 * `GET` `/this/smema/down/`
+#### Boards
 * `POST` `/this/boards/new/`
 * `POST` `/this/boards/delete/`
 * `GET` `/this/boards/all/`
 * `GET` `/this/boards/first/`
 * `GET` `/this/boards/last/`
 * `GET` `/this/boards/query/`
+#### Hermes
 * `GET` `/this/hermes/servicedescription/`
 
 ### [Down](REST-API-Down)stream
+#### SMEMA
 * `GET` `/down/smema/`
 * `POST` `/down/smema/good/`
 * `POST` `/down/smema/bad/`
+#### Boards
 * `POST` `/down/boards/delete/`
 * `GET` `/down/boards/all/`
 * `GET` `/down/boards/first/`
 * `GET` `/down/boards/last/`
 * `GET` `/down/boards/query/`
+#### Hermes
 * `GET` `/down/hermes/servicedescription/`
 * `POST` `/down/hermes/connection/restart`
 
 ### [Scan](REST-API-Scan) Station
+#### Boards
 * `POST` `/scan/boards/new/`
 * `POST` `/scan/boards/delete/`
 * `GET` `/scan/boards/all/`
