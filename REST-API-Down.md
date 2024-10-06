@@ -1,7 +1,9 @@
 [<<- **Back** to REST API Home](REST-API)
 
 ## Index
+#### SMEMA
 * [SMEMA Board Available I/O State](#smema-board-available)
+#### Boards
 * [Set SMEMA Good Board Available I/O State](#set-smema-good-board-available)
 * [Set SMEMA Bad Board Available I/O State](#set-smema-bad-board-available)
 * [Delete Board](#delete-board)
@@ -9,6 +11,8 @@
 * [First Board](#first-board)
 * [Last Board](#last-board)
 * [Query Board](#query-board)
+#### Hermes
+* [Hermes Service Description](#hermes-service-description)
 
 ## SMEMA Board Available
 ### Description
@@ -229,3 +233,32 @@ Note: Either `guid`, `topbarcode` or `bottombarcode` should be used.
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Board Not Found
+
+## Hermes Service Description
+### Description
+Returns the Hermes Service Description from the Downstream Connection
+### URL
+`GET` `/down/hermes/servicedescription/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### JSON Response Example
+```
+{
+    "machineId": "???DownstreamSimulation",
+    "laneId": 1,
+    "interfaceId": "DownstreamInterface",
+    "version": "1.3",
+    "supportedFeatures": {
+        "featureCheckAliveResponse": true,
+        "featureBoardForecast": true,
+        "featureQueryBoardInfo": true,
+        "featureSendBoardInfo": false,
+        "featureCommand": false
+    }
+}
+```
+
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `400` `Bad Request` - Service Description not received.
