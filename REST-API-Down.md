@@ -88,6 +88,7 @@ Deletes a Board from the Downstream Queue
 * `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `422` `Unprocessed` - Missing Board Guid
 * `422` `Unprocessed` - Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## All Boards
 ### Description
@@ -124,6 +125,7 @@ Returns all Boards from the Downstream Queue
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `403` `Forbidden` - API Not Enabled
 
 ## First Board
 ### Description
@@ -159,6 +161,7 @@ Returns the First Board from the Downstream Queue
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - First Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## Last Board
 ### Description
@@ -234,6 +237,7 @@ Note: Either `guid`, `topbarcode` or `bottombarcode` should be used.
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Board Not Found
+* `403` `Forbidden` - API Not Enabled
 
 ## Hermes Service Description
 ### Description
@@ -263,6 +267,7 @@ Returns the Hermes Service Description from the Downstream Connection
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Service Description not received.
+* `403` `Forbidden` - API Not Enabled
 
 ## Restart Hermes Connection
 ### Description
@@ -273,3 +278,4 @@ Reconnects the Downstream Hermes connection
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### HTTP Response Codes
 * `200` `OK`
+* `403` `Forbidden` - API Not Enabled
