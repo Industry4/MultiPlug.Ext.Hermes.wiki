@@ -42,13 +42,14 @@
 |                            | `GET` `/down/boards/query/`   |                                          |
 
 ### [Scan](REST-API-Scan) Station
-#### Boards
-* `POST` `/scan/boards/new/`
-* `POST` `/scan/boards/delete/`
-* `GET` `/scan/boards/all/`
-* `GET` `/scan/boards/first/`
-* `GET` `/scan/boards/last/`
-* `GET` `/scan/boards/query/`
+| Boards                       |
+| ---------------------------- |
+| `POST` `/scan/boards/new/`   |
+| `POST` `/scan/boards/delete/` |
+| `GET` `/scan/boards/all/`    |
+| `GET` `/scan/boards/first/`  |
+| `GET` `/scan/boards/last/`   |
+| `GET` `/scan/boards/query/`  |
 
 ### [Power](REST-API-Power)
 * `POST` `/power/restart/`
