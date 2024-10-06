@@ -2,9 +2,9 @@
 
 ## Index
 #### SMEMA
-* [All SMEMA](#all-smema) SMEMA I/O States
-* [Upstream SMEMA](#upstream-smema) SMEMA I/O States
-* [Downstream SMEMA](#downstream-smema) SMEMA I/O States
+* [All SMEMA](#all-smema) I/O States
+* [Upstream SMEMA](#upstream-smema) I/O States
+* [Downstream SMEMA](#downstream-smema) I/O States
 #### Boards
 * [Add Board](#add-board)
 * [Delete Board](#delete-board)
