@@ -11,6 +11,7 @@ Power Restart the Hermes hardware device
 
 ### HTTP Response Codes
 * `200` `OK`
+* `403` `Forbidden` - API Not Enabled
 
 ## Shutdown
 ### Description
@@ -20,3 +21,4 @@ Power Shutdown the Hermes hardware device
 
 ### HTTP Response Codes
 * `200` `OK`
+* `403` `Forbidden` - API Not Enabled
