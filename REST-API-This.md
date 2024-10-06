@@ -17,7 +17,7 @@
 
 ## All SMEMA
 ### Description
-Returns All the SMEMA I/O States
+Returns All the SMEMA I/O States. For arrays, Index zero(0) is the aggregate result for all proceeding values. Index zero is therefore the value of interest.
 ### URL
 `GET` `/api/multiplug.ext.hermes/smema/`
 ### Data
@@ -51,7 +51,7 @@ Returns All the SMEMA I/O States
 
 ## Upstream SMEMA
 ### Description
-Returns the Upstream SMEMA I/O States
+Returns the Upstream SMEMA I/O States. For arrays, Index zero(0) is the aggregate result for all proceeding values. Index zero is therefore the value of interest.
 ### URL
 `GET` `/api/multiplug.ext.hermes/smema/up/`
 ### Data
@@ -72,7 +72,7 @@ Returns the Upstream SMEMA I/O States
 
 ## Downstream SMEMA
 ### Description
-Returns the Downstream SMEMA I/O States
+Returns the Downstream SMEMA I/O States. For arrays, Index zero(0) is the aggregate result for all proceeding values. Index zero is therefore the value of interest.
 ### URL
 `GET` `/api/multiplug.ext.hermes/smema/down/`
 ### Data
