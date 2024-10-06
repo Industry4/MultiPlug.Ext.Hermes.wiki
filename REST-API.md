@@ -17,6 +17,13 @@
 * `GET` `/lanes/`
 
 ### [Up](REST-API-Up)stream
+| SMEMA                     | Boards                       | Hermes                                 |
+| ------------------------- | ---------------------------- | -------------------------------------- |
+| `GET` `POST` `/up/smema/` | `GET` `/up/boards/all/`      | `GET` `/up/hermes/servicedescription/` |
+|                           | `GET` `/up/boards/forecast/` | `POST` `/up/hermes/connection/restart` |
+|                           |                              |                                        |
+
+
 #### SMEMA
 * `GET` `POST` `/up/smema/`
 #### Boards
