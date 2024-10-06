@@ -93,3 +93,32 @@ Returns any Board Forecast
 * `200` `OK`
 * `400` `BadRequest` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `BadRequest` - Board Forecast Unavailable.
+
+## Hermes Service Description
+### Description
+Returns the Hermes Service Description from the Upstream Connection
+### URL
+`GET` `/up/hermes/servicedescription/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+### JSON Response Example
+```
+{
+    "machineId": "???UpstreamSimulation",
+    "laneId": 1,
+    "interfaceId": "UpStreamInterface",
+    "version": "1.3",
+    "supportedFeatures": {
+        "featureCheckAliveResponse": true,
+        "featureBoardForecast": true,
+        "featureQueryBoardInfo": false,
+        "featureSendBoardInfo": true,
+        "featureCommand": false
+    }
+}
+```
+
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `400` `Bad Request` - Service Description not received.
