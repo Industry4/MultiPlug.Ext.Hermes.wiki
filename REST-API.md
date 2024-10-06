@@ -4,6 +4,10 @@
 * [See MultiPlug issue #66](https://github.com/British-Systems/MultiPlug/issues/66)
 * [These are work in progress](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)
 
+## Response Codes for all APIs
+* `403` `Forbidden` - API Not Enabled
+* `503` `Service Unavailable` - The Multiplug is Starting or Shutting down
+
 ## Index
 * [Lanes](#lanes) List
 * [Up](#upstream)stream
