@@ -33,11 +33,15 @@ Adds a Board to the Scan Station Queue
 * `String` `batchid`
 * `Int` `route`
 * `Int` `action`
+* `Int[]` `Pos` SubBoards Position Array. Length must match BC and St
+* `String[]` `Bc` SubBoards Barcode Array. Length must match Pos and St
+* `Int[]` `St` SubBoards State Array. Length must match Pos and Bc
 
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `422` `Unprocessed` - Missing Compulsory Value
+* `422` `Unprocessed` - Malformed Request: SubBoards. 
 * `403` `Forbidden` - API Not Enabled
 
 ## Delete Board
