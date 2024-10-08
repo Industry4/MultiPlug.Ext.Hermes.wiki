@@ -33,7 +33,7 @@ Adds a Board to the Scan Station Queue
 * `String` `batchid`
 * `Int` `route`
 * `Int` `action`
-* `Int[]` `Pos` SubBoards Position Array. Length must match BC and St
+* `Int[]` `Pos` SubBoards Position Array. Length must match Bc and St
 * `String[]` `Bc` SubBoards Barcode Array. Length must match Pos and St
 * `Int[]` `St` SubBoards State Array. Length must match Pos and Bc
 
