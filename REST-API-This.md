@@ -124,7 +124,7 @@ Adds a Board to This Station Queue
 * `Int` `action`
 * `Int[]` `Pos` SubBoards Position Array. Length must match BC and St
 * `String[]` `Bc` SubBoards Barcode Array. Length must match Pos and St
-* `Int[]` `St SubBoards State Array. Length must match Pos and Bc
+* `Int[]` `St` SubBoards State Array. Length must match Pos and Bc
 
 ### HTTP Response Codes
 * `200` `OK`
