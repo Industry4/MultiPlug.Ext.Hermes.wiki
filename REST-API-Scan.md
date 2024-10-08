@@ -33,9 +33,9 @@ Adds a Board to the Scan Station Queue
 * `String` `batchid`
 * `Int` `route`
 * `Int` `action`
-* `Int Array` `Pos` SubBoards Position. Length must match Bc and St
-* `String Array` `Bc` SubBoards Barcode. Length must match Pos and St
-* `Int Array` `St` SubBoards State. Length must match Pos and Bc
+* `Int Array` `Pos` SubBoards Position. Length must match `Bc` and `St`
+* `String Array` `Bc` SubBoards Barcode. Length must match `Pos` and `St`
+* `Int Array` `St` SubBoards State. Length must match `Pos` and `Bc`
 
 ### HTTP Response Codes
 * `200` `OK`
