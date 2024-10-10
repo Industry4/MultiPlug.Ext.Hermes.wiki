@@ -107,7 +107,7 @@ Returns any Board Forecast
 ### Description
 Returns the Hermes Service Description from the Upstream Connection
 ### URL
-`GET` `/up/hermes/servicedescription/`
+`GET` `/api/multiplug.ext.hermes/up/hermes/servicedescription/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -137,7 +137,7 @@ Returns the Hermes Service Description from the Upstream Connection
 ### Description
 Reconnects the Upstream Hermes connection
 ### URL
-`POST` `/up/hermes/connection/restart`
+`POST` `/api/multiplug.ext.hermes/up/hermes/connection/restart`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### HTTP Response Codes
