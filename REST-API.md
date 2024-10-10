@@ -2,7 +2,7 @@
 
 * APIs need to be enabled using the User Interface before use.
 * The APIs will contain a [Rate Limitor](https://www.cloudflare.com/en-gb/learning/bots/what-is-rate-limiting/) so excessive polling of the API is discouraged. You should instead use MultiPlug's Event Architecture.
-* This work was completed under [issue 17](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) to support OEM Manufacturing Equipment Integration.
+* This work was completed under [issue #17](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) to support OEM Manufacturing Equipment Integration.
 
 #### HTTP Response Codes for all APIs
 * `403` `Forbidden` - API Not Enabled
