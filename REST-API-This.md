@@ -153,7 +153,7 @@ Deletes a Board from the This Station Queue
 ### Description
 Returns all Boards from This Station Queue
 ### URL
-`GET` `/this/boards/all/`
+`GET` `/api/multiplug.ext.hermes/this/boards/all/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -190,7 +190,7 @@ Returns all Boards from This Station Queue
 ### Description
 Returns the First Board from This Station Queue
 ### URL
-`GET` `/this/boards/first/`
+`GET` `/api/multiplug.ext.hermes/this/boards/first/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -226,7 +226,7 @@ Returns the First Board from This Station Queue
 ### Description
 Returns the Last Board from This Station Queue
 ### URL
-`GET` `/this/boards/last/`
+`GET` `/api/multiplug.ext.hermes/this/boards/last/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -262,7 +262,7 @@ Returns the Last Board from This Station Queue
 ### Description
 Returns a Board record with the specified Top or Bottom Barcode
 ### URL
-`GET` `/this/boards/query/`
+`GET` `/api/multiplug.ext.hermes/this/boards/query/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 * `String` `guid` Optional. The Guid of the Board
@@ -303,7 +303,7 @@ Note: Either `guid`, `topbarcode` or `bottombarcode` should be used.
 ### Description
 Returns the Hermes Service Description for this machine
 ### URL
-`GET` `/this/hermes/servicedescription/`
+`GET` `/api/multiplug.ext.hermes/this/hermes/servicedescription/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
