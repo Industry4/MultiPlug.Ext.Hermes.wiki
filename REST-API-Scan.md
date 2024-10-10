@@ -64,7 +64,7 @@ Deletes a Board from the Scan Station Queue
 ### Description
 Returns all Boards from Scan Station Queue
 ### URL
-`GET` `/scan/boards/all/`
+`GET` `/api/multiplug.ext.hermes/scan/boards/all/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -101,7 +101,7 @@ Returns all Boards from Scan Station Queue
 ### Description
 Returns the First Board from Scan Station Queue
 ### URL
-`GET` `/scan/boards/first/`
+`GET` `/api/multiplug.ext.hermes/scan/boards/first/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -137,7 +137,7 @@ Returns the First Board from Scan Station Queue
 ### Description
 Returns the Last Board from Scan Station Queue
 ### URL
-`GET` `/scan/boards/last/`
+`GET` `/api/multiplug.ext.hermes/scan/boards/last/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -173,7 +173,7 @@ Returns the Last Board from Scan Station Queue
 ### Description
 Returns a Board record with the specified Top or Bottom Barcode
 ### URL
-`GET` `/scan/boards/query/`
+`GET` `/api/multiplug.ext.hermes/scan/boards/query/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 * `String` `guid` Optional. The Guid of the Board
