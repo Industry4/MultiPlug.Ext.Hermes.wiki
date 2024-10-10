@@ -94,7 +94,7 @@ Deletes a Board from the Downstream Queue
 ### Description
 Returns all Boards from the Downstream Queue
 ### URL
-`GET` `/down/boards/all/`
+`GET` `/api/multiplug.ext.hermes/down/boards/all/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -131,7 +131,7 @@ Returns all Boards from the Downstream Queue
 ### Description
 Returns the First Board from the Downstream Queue
 ### URL
-`GET` `/down/boards/first/`
+`GET` `/api/multiplug.ext.hermes/down/boards/first/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -167,7 +167,7 @@ Returns the First Board from the Downstream Queue
 ### Description
 Returns the Last Board from the Downstream Queue
 ### URL
-`GET` `/down/boards/last/`
+`GET` `/api/multiplug.ext.hermes/down/boards/last/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -203,7 +203,7 @@ Returns the Last Board from the Downstream Queue
 ### Description
 Returns a Board record with the specified Top or Bottom Barcode
 ### URL
-`GET` `/down/boards/query/`
+`GET` `/api/multiplug.ext.hermes/down/boards/query/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 * `String` `guid` Optional. The Guid of the Board
@@ -244,7 +244,7 @@ Note: Either `guid`, `topbarcode` or `bottombarcode` should be used.
 ### Description
 Returns the Hermes Service Description from the Downstream Connection
 ### URL
-`GET` `/down/hermes/servicedescription/`
+`GET` `/api/multiplug.ext.hermes/down/hermes/servicedescription/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### JSON Response Example
@@ -274,7 +274,7 @@ Returns the Hermes Service Description from the Downstream Connection
 ### Description
 Reconnects the Downstream Hermes connection
 ### URL
-`POST` `/down/hermes/connection/restart`
+`POST` `/api/multiplug.ext.hermes/down/hermes/connection/restart`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 ### HTTP Response Codes
