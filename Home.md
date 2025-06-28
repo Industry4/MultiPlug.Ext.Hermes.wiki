@@ -1,7 +1,3 @@
-## Runtime Digital Twin Animation
-![MultiPlug.Ext.Hermes Animation](https://user-images.githubusercontent.com/14904422/195608767-e408a82f-8f73-4e69-9c45-453246a12d6b.gif)
-
-# FAQs
 ## What is MultiPlug.Ext.Hermes?
 **MultiPlug.Ext.Hermes.dll** is a .NET MultiPlug Extension facilitating the Conversion of **IPC-SMEMA-9851** signals to **[IPC-Hermes-9852](https://www.the-hermes-standard.info/)** messages and back again. The hardware I/O interface connections to SMEMA and network connections for the XML are abstracted from this extension using the Publish / Subscribe architecture of the [MultiPlug Edge Computing Platform](https://www.multiplug.app/). 
 
@@ -9,6 +5,10 @@ Hardware connections for SMEMA are provided by other extensions, for example [Mu
 
 The abstracted architecture means that new extensions can be created to interface directly with [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) or by the use of the in-built REST API. This reduces the time and cost of developing a IPC-Hermes-9852 interface for SMT OEM machine builders.
 
+## Runtime Digital Twin Animation
+![MultiPlug.Ext.Hermes Animation](https://user-images.githubusercontent.com/14904422/195608767-e408a82f-8f73-4e69-9c45-453246a12d6b.gif)
+
+# FAQs
 ## Can I use the .dll in my own bespoke software?
 No. The .dll is an Extension of MultiPlug Edge Computing Platform and not a software development library. 
 
