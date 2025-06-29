@@ -205,7 +205,7 @@ Returns all possible User Actions
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
-* `400` `Bad Request` - Missing Compulsory Value: guid
+* `400` `Bad Request` - Missing Board Guid
 * `400` `Bad Request` - Board Not Found
 * `403` `Forbidden` - API Not Enabled
 
