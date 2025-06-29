@@ -207,3 +207,19 @@ Returns all possible User Actions
 * `400` `Bad Request` - Missing Compulsory Value: guid
 * `400` `Bad Request` - Board Not Found
 * `403` `Forbidden` - API Not Enabled
+
+## Invoke Action Board
+### Description
+Invokes a User Action
+### URL
+`POST` `/api/multiplug.ext.hermes/inspection/boards/action/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+* `String` `guid` The Guid of the Action
+
+### HTTP Response Codes
+* `200` `OK`
+* `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `422` `Unprocessed` - Missing Board Guid
+* `422` `Unprocessed` - Board Not Found
+* `403` `Forbidden` - API Not Enabled
