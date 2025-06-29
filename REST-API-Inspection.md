@@ -6,6 +6,7 @@
 * [First Board](#first-board)
 * [Last Board](#last-board)
 * [Query Board](#query-board)
+* [Action Board](#action-board)
 
 ## Delete Board
 ### Description
