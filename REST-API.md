@@ -17,6 +17,7 @@
 * [This](#this-station) Station
 * [Down](#downstream)stream
 * [Scan](#scan-station) Station
+* [Inspection](#inspection-station) Station
 * [Power](#power) Off or Cycle the hardware device
 
 ## REST URLs
