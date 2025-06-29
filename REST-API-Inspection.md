@@ -223,5 +223,6 @@ Invokes a User Action
 * `200` `OK`
 * `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `422` `Unprocessed` - Missing Board Guid
-* `422` `Unprocessed` - Board Not Found
+* `422` `Unprocessed` - Missing Action Guid
+* `422` `Unprocessed` - Action Not Found
 * `403` `Forbidden` - API Not Enabled
