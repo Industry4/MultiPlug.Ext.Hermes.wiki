@@ -172,3 +172,37 @@ Note: Either `guid`, `topbarcode` or `bottombarcode` should be used.
 * `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
 * `400` `Bad Request` - Board Not Found
 * `403` `Forbidden` - API Not Enabled
+
+## Action Board
+### Description
+***
+### URL
+`GET` `/api/multiplug.ext.hermes/inspection/boards/action/`
+### Data
+* `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
+* `String` `guid`. The Guid of the Board
+
+### JSON Response Example
+```
+{
+    "guid": "0b4c23c1-d991-4c13-9709-b4c6a9f3bf38",
+    "reason": "Failed Board is Equal to 2",
+    "actions": [
+        {
+            "guid": "8bda",
+            "text": "PASS"
+        },
+        {
+            "guid": "5427",
+            "text": "FAIL"
+        }
+    ]
+}
+```
+
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
+* `400` `Bad Request` - Missing Compulsory Value: guid
+* `400` `Bad Request` - Board Not Found
+* `403` `Forbidden` - API Not Enabled
