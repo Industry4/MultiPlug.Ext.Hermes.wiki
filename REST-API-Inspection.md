@@ -175,7 +175,7 @@ Note: Either `guid`, `topbarcode` or `bottombarcode` should be used.
 
 ## Action Board
 ### Description
-***
+Returns all possible User Actions
 ### URL
 `GET` `/api/multiplug.ext.hermes/inspection/boards/action/`
 ### Data
