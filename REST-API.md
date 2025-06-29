@@ -58,6 +58,17 @@
 | `GET` `/scan/boards/last/`   |
 | `GET` `/scan/boards/query/`  |
 
+### [Inspection](REST-API-Inspection) Station
+| Boards                                    |
+| ----------------------------------------- |
+| `POST` `/inspection/boards/delete/`       |
+| `GET` `/inspection/boards/all/`           |
+| `GET` `/inspection/boards/first/`         |
+| `GET` `/inspection/boards/last/`          |
+| `GET` `/inspection/boards/query/`         |
+| `GET` `POST` `/inspection/boards/action/` |
+
+
 ### [Power](REST-API-Power)
 * `POST` `/power/restart/`
 * `POST` `/power/shutdown/`
