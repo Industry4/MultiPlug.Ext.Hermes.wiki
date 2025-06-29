@@ -216,7 +216,8 @@ Invokes a User Action
 `POST` `/api/multiplug.ext.hermes/inspection/boards/action/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
-* `String` `guid` The Guid of the Action
+* `String` `guid` The Guid of the Board
+* `String` `actionguid` The Guid of the Action
 
 ### HTTP Response Codes
 * `200` `OK`
