@@ -15,7 +15,7 @@ No. The .dll is an Extension of MultiPlug Edge Computing Platform and not a soft
 You can run Multiplug and MultiPlug.Ext.Hermes along side you existing software solution as a Windows Service or Linux Daemon and communicate with it via a REST API or another bespoke MultiPlug Extension.
 
 ## What are my SMT OEM Integration Options?
-Please watch this video: [The Hermes Standard OEM Integration Options](https://www.youtube.com/watch?v=M-qtlJRsTUU)
+* YouTube: [The Hermes Standard OEM Integration Options](https://www.youtube.com/watch?v=M-qtlJRsTUU)
 
 ## What is the MultiPlug Edge Computing Platform?
 Multiplug is a extendible .net platform to allow the creation of (web) Browser User Interfaces but intended to be run on the Edge (aka Intranet) and directly on the target device. Natively it provides REST APIs for data connections and web sockets for live user interface updates. The interaction between MultiPlug Extension occurs via Publish / Subscribe architecture of data events. On **Microsoft Windows** it runs as a **service** using .NET Framework, on **Debian Linux** it runs as a **daemon** using the [Mono .NET framework](https://www.mono-project.com/).
