@@ -10,7 +10,7 @@ The abstracted architecture means that new extensions can be created to interfac
 
 # FAQs
 ## Can I use the .dll in my own bespoke software?
-Unfortunately Not. The .dll is an Extension of MultiPlug Edge Computing Platform and not a software development library. 
+Unfortunately not. The .dll is an Extension of MultiPlug Edge Computing Platform and not a software development library. 
 
 You can run Multiplug and MultiPlug.Ext.Hermes along side you existing software solution as a Windows Service or Linux Daemon and communicate with it via a REST API or another bespoke MultiPlug Extension.
 
