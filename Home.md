@@ -49,3 +49,4 @@ The cost of the licence maybe bundled with associated hardware. For example the 
 
 ## Software Developers
 * [REST API](REST-API)
+* [OEM Integration Options](https://www.youtube.com/watch?v=M-qtlJRsTUU)
