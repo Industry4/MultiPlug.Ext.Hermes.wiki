@@ -21,7 +21,7 @@ You can run Multiplug and MultiPlug.Ext.Hermes along side you existing software 
 Multiplug is a extendible .net platform to allow the creation of (web) Browser User Interfaces but intended to be run on the Edge (aka Intranet) and directly on the target device. Natively it provides REST APIs for data connections and web sockets for live user interface updates. The interaction between MultiPlug Extension occurs via Publish / Subscribe architecture of data events. On **Microsoft Windows** it runs as a **service** using .NET Framework, on **Debian Linux** it runs as a **daemon** using the [Mono .NET framework](https://www.mono-project.com/).
 
 ## Who Maintains this Extension?
-[4IR.UK British Systems](https://www.4ir.uk/) has created this extension for their own use but predicts it will be beneficial for the SMTA community. 
+[4IR.UK British Systems](https://www.4ir.uk/) has created this extension and expects it will be beneficial for the SMTA community. 
 
 ## What does it cost?
 It currently runs with a 60 minute evaluation and a Licence [can be purchased](https://www.smartfactorydirect.com/multiplugexthermes-software-license). The maintainer of the software, 4IR.UK British Systems, is ready to have any conversations regarding volume deployments so contact them directly.
