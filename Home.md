@@ -7,6 +7,7 @@ The abstracted architecture means that new extensions can be created to interfac
 
 ## Runtime Digital Twin Animation
 ![MultiPlug.Ext.Hermes Animation](https://github.com/user-attachments/assets/17c61129-01b0-47fc-8368-427ac197c00e)
+* [Create New PCB Record](Create-New-PCB-Record-Runtime-Animation)
 
 # FAQs
 ## Can I use the .dll in my own bespoke software?
