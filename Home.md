@@ -6,7 +6,7 @@ Hardware connections for SMEMA are provided by other extensions, for example [Mu
 The abstracted architecture means that new extensions can be created to interface directly with [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) or by the use of the in-built REST API. This reduces the time and cost of developing a IPC-Hermes-9852 interface for SMT OEM machine builders.
 
 ## Runtime Digital Twin Animation
-![MultiPlug.Ext.Hermes Animation](https://user-images.githubusercontent.com/14904422/195608767-e408a82f-8f73-4e69-9c45-453246a12d6b.gif)
+![MultiPlug.Ext.Hermes Animation](https://github.com/user-attachments/assets/17c61129-01b0-47fc-8368-427ac197c00e)
 
 # FAQs
 ## Can I use the .dll in my own bespoke software?
