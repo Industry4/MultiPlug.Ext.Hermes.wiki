@@ -9,6 +9,7 @@ The abstracted architecture means that new extensions can be created to interfac
 ![MultiPlug.Ext.Hermes Animation](https://github.com/user-attachments/assets/17c61129-01b0-47fc-8368-427ac197c00e)
 * [Create New PCB Record](Create-New-PCB-Record-Runtime-Animation)
 * [Product Recipe Changeover](Product-Recipe-Changeover-Runtime-Animation)
+* [Scan Station](Scan-Station-Runtime-Animation)
 
 # FAQs
 ## Can I use the .dll in my own bespoke software?
