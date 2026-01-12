@@ -36,6 +36,7 @@ The cost of the licence maybe bundled with associated hardware. For example the 
 
 ## What is supported?
 
+* Hermes Standard 1.6
 * [A list of what Hermes Standard features MultiPlug.Ext.Hermes Supports](What-MultiPlug.Ext.Hermes-Supports)
 
 ## Other Features
