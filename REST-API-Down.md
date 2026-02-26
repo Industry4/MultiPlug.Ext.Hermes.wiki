@@ -41,7 +41,7 @@ Sets the SMEMA Good Board Available
 `POST` `/api/multiplug.ext.hermes/down/smema/good/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
-* `Bool` `ready` Options: `true` `false`
+* `Bool` `good` Options: `true` `false`
 ### JSON Response Example
 ```
 {
@@ -61,7 +61,7 @@ Sets the SMEMA Bad Board Available I/O State
 `POST` `/api/multiplug.ext.hermes/down/smema/bad/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
-* `Bool` `ready` Options: `true` `false`
+* `Bool` `bad` Options: `true` `false`
 ### JSON Response Example
 ```
 {
