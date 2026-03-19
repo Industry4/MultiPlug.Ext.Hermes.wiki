@@ -51,7 +51,7 @@ The cost of the licence maybe bundled with associated hardware. For example the 
 | Inspection Station                 | Yes         | [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/10)|
 | IPC CFX Integration                | No*         | Planned |
 | REST API for SMEMA control         | Yes         | [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)|
-| International Language Support     | No          | Future |
+| International Language Support     | No          | Planned [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/149) |
 
 ## Software Developers
 * [REST API](REST-API)
