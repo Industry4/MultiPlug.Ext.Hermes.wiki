@@ -53,6 +53,9 @@ The cost of the licence maybe bundled with associated hardware. For example the 
 | REST API for SMEMA control         | Yes         | [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)|
 | International Language Support     | No          | Planned [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/149) |
 
+## User Manual
+* [User Manual Index](User-Manual)
+
 ## Software Developers
 * [REST API](REST-API)
 * [OEM Integration Options](https://www.youtube.com/watch?v=M-qtlJRsTUU)
