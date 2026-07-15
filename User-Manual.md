@@ -8,6 +8,7 @@ WORK IN PROGRESS
        *  [Hermes](User-Manual-Lane-Setup-Hermes)
        *  [Equipment](User-Manual-Lane-Setup-Equipment)
        *  [Data](User-Manual-Lane-Setup-Data)
+       *  [OEE Analytics](User-Manual-Lane-Setup-OEE)
     *  Upstream
        *  [Hermes](User-Manual-Lane-Upstream-Hermes)
        *  [Data](User-Manual-Lane-Upstream-Data)
