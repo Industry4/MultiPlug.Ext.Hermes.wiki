@@ -1,4 +1,4 @@
-WORK IN PROGRESS
+This User Manual is WORK IN PROGRESS
 
 ### Index
 * [Home](User-Manual-Home)
