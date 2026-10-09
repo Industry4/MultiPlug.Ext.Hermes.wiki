@@ -6,4 +6,4 @@ This page covers the Options and Settings found at the following URL: `extension
 * [Hermes Communications](#Hermes-Communications)
 
 ## Hermes Communications
-Hermes Communications should be `Disabled` if the attached SMT Machine is at the Start of the Prodiction Line.
+Hermes Communications should be `Disabled` if the attached SMT Machine is at the Start of the Production Line.
