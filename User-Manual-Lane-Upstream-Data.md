@@ -3,7 +3,7 @@
 * [Product Recipe Changeover](#Product-Recipe-Changeover)
 
 ## Data Validation
-Data Validation allows you to create a failure situation, or use data from the Scan Station if values are Equal or Not Equal to stated values, for example checking for NULL or blank values.
+Data Validation allows you to create a failure situation, or use data from the [Scan Station](User-Manual-Lane-Scan-Station) if values are Equal or Not Equal to stated values, for example checking for NULL or blank values.
 ## Product Recipe Changeover
 Users or Third Party Systems such as SMT Conveyors, can be alerted when property values of the Hermes Board Record of the next Printed Circuit Board (Board) has changed from the previous Board. The system will prevent movement of the Board until the User or Third Party System has acknowledged the change. There are 3 ways this can be achieved.
 * **Operator Manual Approval**
