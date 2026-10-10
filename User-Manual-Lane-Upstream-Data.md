@@ -25,7 +25,7 @@ Users or Third Party Systems such as SMT Conveyors, can be alerted when property
 
 ### Mismatch Events
 
-Mismatch Events are used for Product Recipe Changeover. By default the properties of the Hermes Board Record are split into two MultiPlug Events called `GUID-ProductRecipeMismatch` and `GUID-MeasurementsMismatch` containing different properties. As with all Multiplug Events, the names of these event can be changed.
+Mismatch Events are used for Product Recipe Changeover. By default the properties of the Hermes Board Record are split into two MultiPlug Events called `GUID-ProductRecipeMismatch` and `GUID-MeasurementsMismatch` containing different properties. As with all Multiplug Events, the names of these events can be changed.
 
 #### GUID-ProductRecipeMismatch
 
