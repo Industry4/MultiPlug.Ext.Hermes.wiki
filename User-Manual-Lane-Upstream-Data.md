@@ -47,7 +47,7 @@ In this example we will send the Board Width to a SMT Conveyor when the property
 * Operator Manual Approval - `Disabled`
 * Automatic via Mismatch Events - `Enabled` (Ticked)
 * Recheck Machine Ready Delay - `2000` Milliseconds
-* Only Width Property - `Enabled` (Ticked)
+* Width Property - `Enabled` (Ticked)
 * Measurements Mismatch Event, Event ID - `lan1-MeasurementsMismatch`
 
 <img width="637" height="557" alt="Automatic Product Recipe Changeover without Feedback" src="https://github.com/user-attachments/assets/c1ae0032-16c3-4da8-8843-9577003efdc7" />
