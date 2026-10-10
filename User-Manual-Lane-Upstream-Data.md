@@ -46,7 +46,7 @@ In this example we will send the Board Width to a SMT Conveyor when the property
 
 * Operator Manual Approval - `Disabled`
 * Automatic via Mismatch Events - `Enabled` (Ticked)
-* Machine Ready Ignored Duration - `1000` Milliseconds
+* Recheck Machine Ready Delay - `2000` Milliseconds
 * Only Width Property - `Enabled` (Ticked)
 * Measurements Mismatch Event, Event ID - `lan1-MeasurementsMismatch`
 
