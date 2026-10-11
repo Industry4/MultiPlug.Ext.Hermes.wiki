@@ -15,7 +15,7 @@ Scan or Click the QR Code to check for Software Updates. Scanning allows the che
 
 ## Current Version
 
-The latest version can be found on the [Releases](https://github.com/Industry4/MultiPlug.Ext.Hermes/releases) page of Github or on [Nuget](https://www.nuget.org/packages/MultiPlug.Ext.Hermes).
+The latest version can be found on the [Releases](https://github.com/Industry4/MultiPlug.Ext.Hermes/releases) page of GitHub or on [Nuget](https://www.nuget.org/packages/MultiPlug.Ext.Hermes).
 
 ## Software Licensing
 
