@@ -59,5 +59,6 @@ The cost of the licence maybe bundled with associated hardware. For example the 
 * [User Manual Index](User-Manual)
 
 ## Software Developers
+* [SMEMA Simulation and Debugging](User-Manual-About#SMEMA-Simulation-and-Debugging)
 * [REST API](REST-API)
 * [OEM Integration Options](https://www.youtube.com/watch?v=M-qtlJRsTUU)
