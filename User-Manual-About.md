@@ -11,14 +11,34 @@ This page covers the Options and Settings found at the following URL: `/extensio
 
 ## Check for Updates
 
+Scan or Click the QR Code to check for Software Updates.
+
 ## Current Version
+
+The latest version can be found on the [Releases](https://github.com/Industry4/MultiPlug.Ext.Hermes/releases) page on Github or on [Nuget](https://www.nuget.org/packages/MultiPlug.Ext.Hermes) 
 
 ## Software Licensing
 
+A Software License file can be downloaded from [4IR.UK British Systems](https://www.4ir.uk/support/licensing/hermes/)
+
+You will require:
+* `Device ID`, which is shown on this page
+* `License Key` which can purchased from a [Software Reseller](https://www.smartfactorydirect.com/multiplugexthermes-software-license)
+
 ## SMEMA Simulation and Debugging
+
+Virtual SMEMA controls which are useful for software integration development are available from the URL: `/apps/multiplug.ext.hermes/smema-mimic/`. For this to work the following setup needs to be applied:
+
+**Setup**
+
+* [Upstream SMEMA](User-Manual-Lane-Upstream-SMEMA) Machine Ready should be subscribed to `SMEMA-Mimic-Upstream-Machine-Ready`
+* [Downstream SMEMA](User-Manual-Lane-Downstream-SMEMA) Good Board Available should be subscribed to `SMEMA-Mimic-Downstream-Board-Available`
+* [Downstream SMEMA](User-Manual-Lane-Downstream-SMEMA) Bad Board Available should be subscribed to `SMEMA-Mimic-Downstream-Failed-Board-Available`
+* Remove all other subscription to SMEMA events if present
 
 ## See also
 
 ### Related YouTube Videos
 * [Software Updates](https://www.youtube.com/watch?v=rSQmxAHE0kE)
 * [Checking for Software Updates](https://www.youtube.com/watch?v=3ZwGhbYU-vA)
+* [For Software Engineers and Integrators of IPC-Hermes-9852](https://www.youtube.com/watch?v=G3o2Ao0ZPxM)
