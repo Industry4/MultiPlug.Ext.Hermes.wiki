@@ -14,7 +14,7 @@
 
 The hardware I/O connection interfaces to SMEMA and network connections for the XML are abstracted from this Extension using the Publish / Subscribe architecture of the MultiPlug Edge Computing Platform. 
 
-Hardware connections for SMEMA are provided by other extensions, for example [MultiPlug.Ext.RasPi.GPIO](https://github.com/Industry4/MultiPlug.Ext.RasPi.GPIO) or [MultiPlug.Ext.Brainboxes](https://github.com/Industry4/MultiPlug.Ext.Brainboxes). Network connections for the XML are also provided by other extensions, for example by the use of [MultiPlug.Ext.Network.Sockets](https://github.com/multiplug-hub/MultiPlug.Ext.Network.Sockets). 
+Hardware connections for SMEMA are provided by other Extensions, for example [MultiPlug.Ext.RasPi.GPIO](https://github.com/Industry4/MultiPlug.Ext.RasPi.GPIO) or [MultiPlug.Ext.Brainboxes](https://github.com/Industry4/MultiPlug.Ext.Brainboxes). Network connections for the XML are also provided by other Extensions, for example by the use of [MultiPlug.Ext.Network.Sockets](https://github.com/multiplug-hub/MultiPlug.Ext.Network.Sockets). 
 
 The abstracted architecture means that new extensions can be created to interface directly with [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) or by the use of the in-built REST API. This reduces the time and cost of developing a IPC-Hermes-9852 interface for SMT OEM machine builders.
 
