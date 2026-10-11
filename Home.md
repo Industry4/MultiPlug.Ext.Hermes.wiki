@@ -48,7 +48,7 @@ The cost of the licence maybe bundled with associated hardware. For example the 
 
 ## What Hermes Standard features are supported?
 
-* Hermes Standard 1.6
+* **The Hermes Standard 1.6**. The latest Hermes Standard is published at [the-hermes-standard.info](https://www.the-hermes-standard.info/download/)
 * [View a list](What-MultiPlug.Ext.Hermes-Supports) of what Hermes Standard features MultiPlug.Ext.Hermes supports
 
 ## Where to Download it?
