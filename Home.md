@@ -49,7 +49,7 @@ The cost of the licence maybe bundled with associated hardware. For example the 
 ## What Hermes Standard features are supported?
 
 * Hermes Standard 1.6
-* [A list of what Hermes Standard features MultiPlug.Ext.Hermes Supports](What-MultiPlug.Ext.Hermes-Supports)
+* [View a list](What-MultiPlug.Ext.Hermes-Supports) of what Hermes Standard features MultiPlug.Ext.Hermes Supports
 
 ## Where to Download it?
 * Download the `.nupkg` file from [GitHub](https://github.com/Industry4/MultiPlug.Ext.Hermes/releases) or [Nuget](https://www.nuget.org/packages/MultiPlug.Ext.Hermes) and then sideload it into your [MultiPlug](https://www.multiplug.app/) instance.
