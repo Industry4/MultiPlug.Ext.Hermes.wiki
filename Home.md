@@ -23,7 +23,7 @@ The abstracted architecture means that new extensions can be created to interfac
 
 ## Runtime Digital Twin Animation
 
-<img width="1001" height="693" alt="ipc-hermes-9852-Runtime" src="https://github.com/user-attachments/assets/3fd573a3-7ec1-4347-9da4-c90118f15104" />
+<img width="800" height="554" alt="ipc-hermes-9852-Runtime" src="https://github.com/user-attachments/assets/5caa75a4-af24-4b99-b87e-670b61068d44" />
 
 ### See More
 * [Create New PCB Record](Create-New-PCB-Record-Runtime-Animation)
