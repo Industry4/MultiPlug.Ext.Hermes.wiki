@@ -5,6 +5,7 @@ This page covers the Options and Settings found at the following URL: `/extensio
 #### Chapters
 * [Data Validation](#Data-Validation)
 * [Product Recipe Changeover](#Product-Recipe-Changeover)
+* * [Example Configurations](#example-configurations)
 * [See Also](#see-also)
 
 ## Data Validation
