@@ -39,7 +39,7 @@ You can run Multiplug and MultiPlug.Ext.Hermes along side you existing software 
 * YouTube: [The Hermes Standard OEM Integration Options](https://www.youtube.com/watch?v=M-qtlJRsTUU)
 
 ## What is the MultiPlug Edge Computing Platform?
-Multiplug is a extendible .net platform to allow the creation of (web) Browser User Interfaces but intended to be run on the Edge (aka Intranet) and directly on the target device. Natively it provides REST APIs for data connections and web sockets for live user interface updates. The interaction between MultiPlug Extension occurs via Publish / Subscribe architecture of data events. On **Microsoft Windows** it runs as a **service** using .NET Framework, on **Debian Linux** it runs as a **daemon** using the [Mono .NET framework](https://www.mono-project.com/).
+Multiplug is a extendible .net platform to allow the creation of (web) Browser User Interfaces but intended to be run on the Edge (aka Intranet) and directly on the target device. Natively it provides REST APIs for data connections and web sockets for live user interface updates. The interaction between MultiPlug Extension occurs via Publish / Subscribe architecture of data events. On **Microsoft Windows** it runs as a **service** using [.NET Framework](https://en.wikipedia.org/wiki/.NET_Framework), on **Debian Linux** it runs as a **daemon** using the [Mono .NET framework](https://www.mono-project.com/).
 * [Install MultiPlug](https://www.multiplug.app/)
 
 ## Who Maintains this Extension?
