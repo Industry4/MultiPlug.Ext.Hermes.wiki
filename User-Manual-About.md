@@ -19,7 +19,7 @@ The latest version can be found on the [Releases](https://github.com/Industry4/M
 
 ## Software Licensing
 
-A Software License file can be downloaded from [4IR.UK British Systems](https://www.4ir.uk/support/licensing/hermes/)
+A software license file can be downloaded from [4IR.UK British Systems](https://www.4ir.uk/support/licensing/hermes/). The file can then be added to this page.
 
 You will require:
 * `Device ID`, which is shown on this page
