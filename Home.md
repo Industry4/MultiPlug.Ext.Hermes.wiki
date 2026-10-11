@@ -7,6 +7,9 @@ Hardware connections for SMEMA are provided by other extensions, for example [Mu
 
 The abstracted architecture means that new extensions can be created to interface directly with [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) or by the use of the in-built REST API. This reduces the time and cost of developing a IPC-Hermes-9852 interface for SMT OEM machine builders.
 
+## User Manual
+* [User Manual Index](User-Manual)
+
 ## Runtime Digital Twin Animation
 ![MultiPlug.Ext.Hermes Animation](https://github.com/user-attachments/assets/17c61129-01b0-47fc-8368-427ac197c00e)
 ### See More
@@ -54,9 +57,6 @@ The cost of the licence maybe bundled with associated hardware. For example the 
 | IPC CFX Integration                | No*         | Planned |
 | REST API for SMEMA control         | Yes         | [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17)|
 | International Language Support     | No          | Planned [Read Me](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/149) |
-
-## User Manual
-* [User Manual Index](User-Manual)
 
 ## Software Developers
 * [SMEMA Simulation and Debugging](User-Manual-About#SMEMA-Simulation-and-Debugging)
