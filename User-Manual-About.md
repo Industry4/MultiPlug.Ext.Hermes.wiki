@@ -23,7 +23,7 @@ A software license file can be downloaded from [4IR.UK British Systems](https://
 
 You will require:
 * `Device ID`, which is shown on this page
-* `License Key` which can purchased from a [Software Reseller](https://www.smartfactorydirect.com/multiplugexthermes-software-license)
+* `License Key` which can purchased from a [Software Reseller](https://www.smartfactorydirect.com/multiplugexthermes-software-license) or may be the serial number of the device MultiPlug.Ext.Hermes is running on. Contact your Vendor for clarification.
 
 ## SMEMA Simulation and Debugging
 
