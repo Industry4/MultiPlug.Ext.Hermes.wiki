@@ -62,6 +62,7 @@ In this example we will send the Board Width to a SMT Conveyor when the property
 ## See also
 
 ### Related YouTube Videos
+* [IPC-Hermes-9852 Data Validation](https://www.youtube.com/watch?v=yMGi6DfeNEA)
 * [SMT Product Recipe Changeover](https://www.youtube.com/watch?v=d2MaOTMSlO8)
 
 ### Third Party SMT Equipment User Manuals
