@@ -1,3 +1,7 @@
+<p align="center">
+<img width="382" height="69" alt="The Hermes Standard" src="https://github.com/user-attachments/assets/fc5aee8e-dffb-442b-9550-6df7baf5bd69" />
+</p>
+
 #### Chapters
 * [What is MultiPlug.Ext.Hermes?](#what-is-multiplugexthermes)
 * [User Manual](#User-Manual)
