@@ -46,10 +46,13 @@ MultiPlug.Ext.Hermes currently runs with a 60 minute evaluation and a Licence [c
 
 The cost of the licence maybe bundled with associated hardware. For example the [SMEMA Hermes Adaptor](https://www.the-hermes-standard-smema-adaptor.info/).
 
-## What is supported?
+## What Hermes Standard features are supported?
 
 * Hermes Standard 1.6
 * [A list of what Hermes Standard features MultiPlug.Ext.Hermes Supports](What-MultiPlug.Ext.Hermes-Supports)
+
+## Where to Download it?
+* Download the `.nupkg` file from [GitHub](https://github.com/Industry4/MultiPlug.Ext.Hermes/releases) or [Nuget](https://www.nuget.org/packages/MultiPlug.Ext.Hermes) and then sideload it into your [MultiPlug](https://www.multiplug.app/) instance.
 
 ## Other Features
 
