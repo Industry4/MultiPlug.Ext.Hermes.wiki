@@ -31,9 +31,9 @@ Virtual SMEMA controls which are useful for software integration development are
 
 **Setup**
 
-* [Upstream SMEMA](User-Manual-Lane-Upstream-SMEMA) Machine Ready should be subscribed to `SMEMA-Mimic-Upstream-Machine-Ready`
-* [Downstream SMEMA](User-Manual-Lane-Downstream-SMEMA) Good Board Available should be subscribed to `SMEMA-Mimic-Downstream-Board-Available`
-* [Downstream SMEMA](User-Manual-Lane-Downstream-SMEMA) Bad Board Available should be subscribed to `SMEMA-Mimic-Downstream-Failed-Board-Available`
+* [Upstream SMEMA](User-Manual-Lane-Upstream-SMEMA) `Machine Ready` should be subscribed to `SMEMA-Mimic-Upstream-Machine-Ready`
+* [Downstream SMEMA](User-Manual-Lane-Downstream-SMEMA) `Good Board Available` should be subscribed to `SMEMA-Mimic-Downstream-Board-Available`
+* [Downstream SMEMA](User-Manual-Lane-Downstream-SMEMA) `Bad Board Available` should be subscribed to `SMEMA-Mimic-Downstream-Failed-Board-Available`
 * Remove all other subscription to SMEMA events if present
 
 ## See also
