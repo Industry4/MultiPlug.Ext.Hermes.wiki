@@ -43,7 +43,7 @@ Multiplug is a extendible .net platform to allow the creation of (web) Browser U
 * [Install MultiPlug](https://www.multiplug.app/)
 
 ## Who Maintains this Extension?
-[4IR.UK British Systems](https://www.4ir.uk/) has created this extension and expects it will be beneficial for the SMTA community. 
+[4IR.UK British Systems](https://www.4ir.uk/contact-us) has created this extension and expects it will be beneficial for the SMTA community. 
 
 ## What does it cost?
 MultiPlug.Ext.Hermes currently runs with a 60 minute evaluation and a Licence [can be purchased](https://www.smartfactorydirect.com/multiplugexthermes-software-license). The maintainer of the software, 4IR.UK British Systems, is ready to have any conversations regarding volume deployments so contact them directly.
