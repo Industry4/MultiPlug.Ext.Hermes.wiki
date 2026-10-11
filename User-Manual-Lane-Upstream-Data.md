@@ -9,7 +9,12 @@ This page covers the Options and Settings found at the following URL: `/extensio
 * [See Also](#see-also)
 
 ## Data Validation
-Data Validation allows you to create a failure situation, or use data from the [Scan Station](User-Manual-Lane-Scan-Station) if values are Equal or Not Equal to stated values, for example checking for NULL or blank values.
+Data Validation allows you to create no-go failure situations by comparing, using `Equal` or `Not Equal` methods, to fixed values or varible values taken from the [Scan Station](User-Manual-Lane-Scan-Station).
+
+**Examples**
+* NULL or Blank values.
+* Barcodes are identical between the Hermes Property and the Scanned Value.
+
 ## Product Recipe Changeover
 Users or Third Party Systems such as SMT Conveyors, can be alerted when property values of the Hermes Board Record of the next Printed Circuit Board (Board) has changed from the previous Board. The system will prevent movement of the Board until the User or Third Party System has acknowledged the change. There are 3 ways this can be achieved.
 * **Operator Manual Approval**
