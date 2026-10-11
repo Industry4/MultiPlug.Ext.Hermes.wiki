@@ -13,6 +13,8 @@ This page covers the Options and Settings found at the following URL: `/extensio
 
 Scan or [Click](https://updates.multiplug.app/apps/MultiPlug.Ext.Nuget/Update-Checker/?multiplug.ext.hermes) the QR Code to check for Software Updates. Scanning allows the checking of the latest version using the internet connection of the mobile device you used to scan the code in situations where the device running MultiPlug.Ext.Hermes doesn't have a internet connection.
 
+To manually check the latest version navigate to the following URL and upload your Recipe File: [updates.multiplug.app](https://updates.multiplug.app/)
+
 ## Current Version
 
 The latest version can be found on the [Releases](https://github.com/Industry4/MultiPlug.Ext.Hermes/releases) page of GitHub or on [Nuget](https://www.nuget.org/packages/MultiPlug.Ext.Hermes).
