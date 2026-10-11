@@ -9,7 +9,7 @@ This page covers the Options and Settings found at the following URL: `/extensio
 * [See Also](#see-also)
 
 ## Data Validation
-Data Validation allows you to create no-go failure situations by comparing, using `Equal` or `Not Equal` methods, to fixed values or variable values taken from the [Scan Station](User-Manual-Lane-Scan-Station). This happens on the Upstream so a Hermes Board Record will be checked on entry to the SMT Machine, if you want the Board to be validated on Exit instead, Data Validation is also available on the [Downstream](User-Manual-Lane-Downstream-Data).
+Data Validation allows you to create no-go failure situations by comparing, using `Equal` or `Not Equal` methods, to fixed values or variable values taken from the [Scan Station](User-Manual-Lane-Scan-Station). This happens on the Upstream so a Hermes Board Record will be checked on entry to the SMT Machine, if you want the Board to be validated on Exit instead, Data Validation is also available on the [Downstream](User-Manual-Lane-Downstream-Data#data-validation).
 
 **Examples**
 * NULL or Blank values.
