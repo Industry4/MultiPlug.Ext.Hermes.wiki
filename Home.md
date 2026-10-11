@@ -1,3 +1,10 @@
+#### Chapters
+* [What is MultiPlug.Ext.Hermes?](#Data-Validation)
+* [User Manual](#User-Manual)
+* [Runtime Digital Twin Animation](#Runtime-Digital-Twin-Animation)
+* [FAQs](#faqs)
+* [Software Developers](#Software-Developers)
+
 ## What is MultiPlug.Ext.Hermes?
 **MultiPlug.Ext.Hermes.dll** is a .NET MultiPlug Extension facilitating the Conversion of **IPC-SMEMA-9851** signals to **[IPC-Hermes-9852](https://www.the-hermes-standard.info/)** messages and back again.
 
