@@ -11,7 +11,7 @@ This page covers the Options and Settings found at the following URL: `/extensio
 
 ## Check for Updates
 
-Scan or Click the QR Code to check for Software Updates. Scanning allows the checking of the latest version using the internet connection of the mobile device you used to scan the code in situations where the device running MultiPlug.Ext.Hermes doesn't have a internet connection.
+Scan or [Click](https://updates.multiplug.app/apps/MultiPlug.Ext.Nuget/Update-Checker/?multiplug.ext.hermes) the QR Code to check for Software Updates. Scanning allows the checking of the latest version using the internet connection of the mobile device you used to scan the code in situations where the device running MultiPlug.Ext.Hermes doesn't have a internet connection.
 
 ## Current Version
 
