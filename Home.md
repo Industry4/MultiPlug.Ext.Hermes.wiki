@@ -10,7 +10,7 @@
 * [Software Developers](#Software-Developers)
 
 ## What is MultiPlug.Ext.Hermes?
-**MultiPlug.Ext.Hermes.dll** is a .NET [MultiPlug](https://www.multiplug.app/) Extension facilitating the Conversion of **IPC-SMEMA-9851** signals to **[IPC-Hermes-9852](https://www.the-hermes-standard.info/)** messages and back again.
+**MultiPlug.Ext.Hermes.dll** is a .NET [MultiPlug](https://www.multiplug.app/) Extension facilitating the Conversion of **[IPC-SMEMA-9851](https://en.wikipedia.org/wiki/SMEMA)** signals to **[IPC-HERMES-9852](https://www.the-hermes-standard.info/)** messages and back again.
 
 The hardware I/O interface connections to SMEMA and network connections for the XML are abstracted from this extension using the Publish / Subscribe architecture of the MultiPlug Edge Computing Platform. 
 
