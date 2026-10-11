@@ -16,3 +16,8 @@ Data Validation allows you to create No-Go failure situations by comparing, usin
 * NULL or Blank values.
 * Replacing Hermes Property values with values taken from the Scanned Value.
 * Barcodes are identical between the Hermes Property and the Scanned Value.
+
+## See also
+
+### Related YouTube Videos
+* [IPC-Hermes-9852 Data Validation](https://www.youtube.com/watch?v=yMGi6DfeNEA)
