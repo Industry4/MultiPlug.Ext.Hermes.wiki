@@ -17,11 +17,14 @@ Deletes a Board from the Inspection Station Queue
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
 * `String` `guid` The Guid of the Board
+* `String` `boardid` The Board ID of the Board. ( _Introduced in 1.0.34 [#174](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/174)_ )
+
+There must be a value for `guid` OR `boardid` unless when the queue length is 1, then they are Optional. ( _Introduced in 1.0.34 [#175](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/175)_ )
 
 ### HTTP Response Codes
 * `200` `OK`
 * `422` `Unprocessed` - Lane Not Found. If `lane` guid not specified, no lanes are setup.
-* `422` `Unprocessed` - Missing Board Guid
+* `422` `Unprocessed` - Missing Board Guid or Board Id
 * `422` `Unprocessed` - Board Not Found
 * `403` `Forbidden` - API Not Enabled
 
