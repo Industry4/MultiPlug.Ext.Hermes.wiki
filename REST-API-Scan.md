@@ -15,7 +15,7 @@ Adds a Board to the Scan Station Queue
 `POST` `/api/multiplug.ext.hermes/scan/boards/new/`
 ### Data
 * `String` `lane` Optional. [Guid of the Lane](REST-API-Lanes). If not specified then first lane will be used.
-* `String` `boardid`
+* `String` `boardid` Optional. Board ID will be generated automatically. ( _Introduced in 1.0.34 [#173](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/173)_ )
 * `String` `boardidcreatedby`
 * `Int` `failedboard`
 * `String` `producttypeid`
